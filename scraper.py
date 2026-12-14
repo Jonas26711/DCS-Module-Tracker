@@ -14,7 +14,7 @@ MODULES = [
     {"id": "fa18c", "name": "DCS: F/A-18C Hornet", "category": "Flugzeuge", "steam_id": "411950", "ed_path": "/en/shop/modules/hornet/", "ed_usd": 79.99},
     {"id": "f16c", "name": "DCS: F-16C Viper", "category": "Flugzeuge", "steam_id": "1090850", "ed_path": "/en/shop/modules/viper/", "ed_usd": 79.99},
     {"id": "f14", "name": "DCS: F-14 Tomcat", "category": "Flugzeuge", "steam_id": "411893", "ed_path": "/en/shop/modules/tomcat/", "ed_usd": 79.99},
-    {"id": "f4e", "name": "DCS: F-4E Phantom II", "category": "Flugzeuge", "steam_id": "2569590", "ed_path": "/en/shop/modules/phantom/", "ed_usd": 79.99},
+    {"id": "f4e", "name": "DCS: F-4E Phantom II", "category": "Flugzeuge", "steam_id": "2385930", "ed_path": "/en/shop/modules/phantom/", "ed_usd": 79.99},
     {"id": "a10c2", "name": "DCS: A-10C II Tank Killer", "category": "Flugzeuge", "steam_id": "1431060", "ed_path": "/en/shop/modules/tank_killer/", "ed_usd": 79.99},
     {"id": "f15e", "name": "DCS: F-15E Strike Eagle", "category": "Flugzeuge", "steam_id": "2139870", "ed_path": "/en/shop/modules/f-15e/", "ed_usd": 79.99},
     {"id": "jf17", "name": "DCS: JF-17 Thunder", "category": "Flugzeuge", "steam_id": "1152060", "ed_path": "/en/shop/modules/jf-17/", "ed_usd": 79.99},
@@ -43,7 +43,7 @@ MODULES = [
     {"id": "uh1h", "name": "DCS: UH-1H Huey", "category": "Helikopter", "steam_id": "240500", "ed_path": "/en/shop/modules/dcs_uh1h_huey/", "ed_usd": 49.99},
     {"id": "mi8", "name": "DCS: Mi-8MTV2 Magnificent Eight", "category": "Helikopter", "steam_id": "249320", "ed_path": "/en/shop/modules/dcs_mi8mtv2_magnificent_eight/", "ed_usd": 49.99},
     {"id": "sa342", "name": "DCS: SA342 Gazelle", "category": "Helikopter", "steam_id": "411890", "ed_path": "/en/shop/modules/gazelle/", "ed_usd": 49.99},
-    {"id": "oh58d", "name": "DCS: OH-58D Kiowa Warrior", "category": "Helikopter", "steam_id": "2937000", "ed_path": "/en/shop/modules/kiowa/", "ed_usd": 69.99},
+    {"id": "oh58d", "name": "DCS: OH-58D Kiowa Warrior", "category": "Helikopter", "steam_id": "2758520", "ed_path": "/en/shop/modules/kiowa/", "ed_usd": 69.99},
     {"id": "ch47f", "name": "DCS: CH-47F Chinook", "category": "Helikopter", "steam_id": "2937010", "ed_path": "/en/shop/modules/chinook/", "ed_usd": 69.99},
 
     # --- KARTEN ---
@@ -85,6 +85,10 @@ def fetch_steam_data(app_id):
         res = requests.get(api_url, timeout=10).json()
         if res and res.get(app_id, {}).get("success"):
             data = res[app_id]["data"]
+            title = data.get("name", "")
+            # Sicherheits-Check: Nur übernehmen, wenn es wirklich zu DCS gehört!
+            if "DCS" not in title.upper() and data.get("fullgame", {}).get("appid") != "223750":
+                return None
             price_info = data.get("price_overview", {})
             return {
                 "price": price_info.get("final", 0) / 100.0,
@@ -97,7 +101,6 @@ def fetch_steam_data(app_id):
     return None
 
 def fetch_ed_details(ed_url, default_usd, usd_eur_rate):
-    """Liest exakt den Hauptpreis (keine Bundles unten auf der Seite) und das Produktbild von ED."""
     price_usd = default_usd
     ed_image = ""
     try:
@@ -105,13 +108,16 @@ def fetch_ed_details(ed_url, default_usd, usd_eur_rate):
         res = requests.get(ed_url, headers=headers, timeout=10)
         if res.status_code == 200:
             soup = BeautifulSoup(res.text, "html.parser")
-            # Offizielles Vorschaubild aus OpenGraph Meta-Tag holen (immer hochauflösend & zuverlässig)
             og_img = soup.find("meta", property="og:image")
             if og_img and og_img.get("content"):
                 img_src = og_img["content"]
                 ed_image = img_src if img_src.startswith("http") else ED_DOMAIN + img_src
+            if not ed_image:
+                for img in soup.find_all("img", src=True):
+                    if "/upload/iblock/" in img["src"]:
+                        ed_image = img["src"] if img["src"].startswith("http") else ED_DOMAIN + img["src"]
+                        break
 
-            # Nur in den ersten 2500 Zeichen der Hauptbeschreibung nach dem Produktpreis suchen
             top_section = soup.find("div", class_=re.compile(r"product|buy|price|detail", re.I))
             search_area = top_section.get_text(" ", strip=True) if top_section else soup.get_text(" ", strip=True)[:2500]
             matches = re.findall(r"\$(\d+\.\d{2})", search_area)
@@ -138,10 +144,9 @@ def main():
         steam_price = steam["price"] if steam and steam["price"] > 0 else fallback_eur
         original_price = steam["original_price"] if steam and steam["original_price"] > 0 else max(steam_price, fallback_eur)
 
-        # Steam-Header-Bild bevorzugen, falls nicht vorhanden offizielles ED-Bild nutzen
         steam_img = steam["image"] if steam else ""
         final_image = steam_img if steam_img else ed_image
-        steam_url = steam["url"] if steam else f"{STEAM_DOMAIN}/app/{mod['steam_id']}/"
+        steam_url = steam["url"] if steam else f"{STEAM_DOMAIN}/search/?term={requests.utils.quote(mod['name'])}"
 
         if steam_price <= ed_price:
             best_price = steam_price
