@@ -1,279 +1,369 @@
-
 <!DOCTYPE html>
 <html lang="de">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="theme-color" content="#101a29">
-  <title>DCS Module Price Tracker</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DCS Preisvergleich & Shop Tracker</title>
+    <script src="https://jsdelivr.net"></script>
+    <style>
+        :root {
+            --gh-blue: #00529B;
+            --gh-blue-dark: #003B70;
+            --gh-orange: #FF6600;
+            --gh-bg: #F2F4F7;
+            --gh-card: #FFFFFF;
+            --gh-border: #DCE1E7;
+            --gh-green: #1E8E3E;
+            --gh-green-bg: #E6F4EA;
+            --gh-red: #D93025;
+            --gh-text: #222222;
+            --gh-muted: #5F6368;
+        }
+        * { box-sizing: border-box; margin: 0; padding: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif; }
+        body { background-color: var(--gh-bg); color: var(--gh-text); }
+        header { background-color: var(--gh-blue); color: white; padding: 14px 24px; box-shadow: 0 2px 5px rgba(0,0,0,0.15); }
+        .header-inner { max-width: 1240px; margin: 0 auto; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 15px; }
+        .logo { font-size: 1.5rem; font-weight: 800; display: flex; align-items: center; gap: 8px; }
+        .logo span { background: var(--gh-orange); padding: 2px 8px; border-radius: 4px; font-size: 0.9rem; }
+        .status-badge { font-size: 0.85rem; background: rgba(255,255,255,0.18); padding: 6px 12px; border-radius: 20px; }
+        nav { background-color: var(--gh-blue-dark); border-bottom: 3px solid var(--gh-orange); }
+        .nav-inner { max-width: 1240px; margin: 0 auto; display: flex; gap: 5px; padding: 0 24px; flex-wrap: wrap; }
+        .nav-btn { background: transparent; border: none; color: #E0E8F0; padding: 12px 20px; font-size: 0.95rem; font-weight: 600; cursor: pointer; display: flex; align-items: center; gap: 8px; }
+        .nav-btn:hover { background: rgba(255,255,255,0.1); color: white; }
+        .nav-btn.active { background: var(--gh-orange); color: white; }
+        .badge-count { background: white; color: var(--gh-blue-dark); font-size: 0.75rem; padding: 1px 6px; border-radius: 10px; font-weight: 700; }
+        .container { max-width: 1240px; margin: 20px auto; padding: 0 24px; }
+        .tab-section { display: none; }
+        .tab-section.active { display: block; }
+        #triggered-alerts-box { background: #FEF7E0; border: 2px solid var(--gh-orange); border-left: 6px solid var(--gh-red); border-radius: 6px; padding: 14px 18px; margin-bottom: 20px; display: none; }
+        #triggered-alerts-box h3 { color: var(--gh-red); font-size: 1rem; margin-bottom: 8px; }
+        .alert-hit-item { display: flex; justify-content: space-between; align-items: center; padding: 6px 0; border-bottom: 1px solid #F0DFC8; font-size: 0.92rem; }
+        .alert-hit-item:last-child { border-bottom: none; }
+        .filter-bar { background: var(--gh-card); border: 1px solid var(--gh-border); border-radius: 6px; padding: 14px; margin-bottom: 20px; display: flex; flex-wrap: wrap; gap: 12px; align-items: center; }
+        .filter-bar input[type="text"], .filter-bar select { padding: 9px 12px; border: 1px solid var(--gh-border); border-radius: 4px; font-size: 0.95rem; }
+        .filter-bar input[type="text"] { flex: 1; min-width: 220px; }
+        .checkbox-label { display: flex; align-items: center; gap: 6px; font-size: 0.92rem; font-weight: 600; cursor: pointer; }
+        .modules-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(290px, 1fr)); gap: 18px; }
+        .module-card { background: var(--gh-card); border: 1px solid var(--gh-border); border-radius: 6px; overflow: hidden; display: flex; flex-direction: column; }
+        .module-card.is-favorite { border: 2px solid var(--gh-orange); }
+        .card-img-wrapper { position: relative; width: 100%; height: 140px; background: #1a222d; }
+        .card-img-wrapper img { width: 100%; height: 100%; object-fit: cover; }
+        .fav-btn { position: absolute; top: 8px; right: 8px; background: rgba(0, 0, 0, 0.7); color: #ccc; border: none; border-radius: 50%; width: 34px; height: 34px; font-size: 1.2rem; cursor: pointer; }
+        .fav-btn.active { color: #FFD700; background: rgba(0, 0, 0, 0.85); }
+        .discount-badge { position: absolute; top: 8px; left: 8px; background: var(--gh-green); color: white; font-weight: 800; font-size: 0.85rem; padding: 4px 8px; border-radius: 4px; }
+        .card-body { padding: 14px; display: flex; flex-direction: column; flex: 1; }
+        .category-tag { font-size: 0.75rem; color: var(--gh-muted); text-transform: uppercase; font-weight: 700; margin-bottom: 4px; }
+        .module-title { font-size: 1.08rem; font-weight: 700; color: var(--gh-blue); margin-bottom: 12px; }
+        .price-box { background: #F8FAFC; border: 1px solid var(--gh-border); border-radius: 4px; padding: 10px; margin-top: auto; }
+        .best-price-row { display: flex; align-items: baseline; justify-content: space-between; gap: 8px; }
+        .best-price { font-size: 1.45rem; font-weight: 800; color: var(--gh-green); }
+        .best-price.regular { color: var(--gh-text); }
+        .shop-badge { font-size: 0.8rem; font-weight: 700; padding: 3px 7px; border-radius: 4px; background: #E8F0FE; color: var(--gh-blue); }
+        .shop-badge.ed { background: #FFF0E6; color: #C2410C; }
+        .old-price { font-size: 0.82rem; color: var(--gh-muted); text-decoration: line-through; margin-top: 2px; }
+        .card-actions { display: flex; gap: 8px; margin-top: 12px; }
+        .btn { flex: 1; padding: 8px 10px; border: none; border-radius: 4px; font-size: 0.88rem; font-weight: 600; cursor: pointer; text-align: center; text-decoration: none; }
+        .btn-details { background: var(--gh-blue); color: white; }
+        .btn-shop { background: var(--gh-orange); color: white; }
+        .details-panel, .alert-panel { background: var(--gh-card); border: 1px solid var(--gh-border); border-radius: 6px; padding: 20px; }
+        .details-header { display: flex; flex-wrap: wrap; gap: 20px; align-items: center; border-bottom: 1px solid var(--gh-border); padding-bottom: 18px; margin-bottom: 20px; }
+        .details-header img { width: 240px; border-radius: 6px; border: 1px solid var(--gh-border); }
+        .shop-comparison-table, .alert-list-table { width: 100%; border-collapse: collapse; margin: 15px 0 25px 0; }
+        .shop-comparison-table th, .shop-comparison-table td, .alert-list-table th, .alert-list-table td { border-bottom: 1px solid var(--gh-border); padding: 12px; text-align: left; }
+        .shop-comparison-table th, .alert-list-table th { background: #F4F6F9; color: var(--gh-blue-dark); }
+        .chart-container { position: relative; height: 340px; width: 100%; }
+        .alert-form { display: flex; flex-wrap: wrap; gap: 12px; margin-bottom: 24px; padding-bottom: 20px; border-bottom: 1px solid var(--gh-border); }
+        .alert-form select, .alert-form input { padding: 10px; border: 1px solid var(--gh-border); border-radius: 4px; font-size: 0.95rem; }
+        .btn-danger { background: var(--gh-red); color: white; padding: 6px 10px; border: none; border-radius: 4px; cursor: pointer; }
+    </style>
 </head>
 <body>
-
-<header class="header">
-  <a class="brand" href="#" id="homeButton">
-    <span class="brand-logo"><span>✈</span></span>
-    <span>DCS <b>PRICE TRACKER</b></span>
-  </a>
-
-  <nav class="main-nav">
-    <button class="nav-link active" data-view="modules">Module</button>
-    <button class="nav-link" data-view="alerts">
-      Preisalarme <span class="nav-count" id="navAlertCount">0</span>
-    </button>
-  </nav>
-
-  <div class="header-right">
-    <span class="connection"><i></i> DEMO</span>
-  </div>
+<header>
+    <div class="header-inner">
+        <div class="logo">DCS Preisvergleich <span>LIVE</span></div>
+        <div class="status-badge" id="api-status">Lade Live-Daten...</div>
+    </div>
 </header>
-
-<main class="container">
-
-  <!-- MODULE VIEW -->
-  <section id="modulesView" class="view active">
-
-    <div class="hero">
-      <div>
-        <div class="eyebrow">DIGITAL COMBAT SIMULATOR</div>
-        <h1>Finde den richtigen<br><span>Zeitpunkt zum Kaufen.</span></h1>
-        <p>Behalte die Preise deiner DCS-Module im Blick und verpasse keine Angebote mehr.</p>
-      </div>
-      <div class="hero-decoration">DCS</div>
+<nav>
+    <div class="nav-inner">
+        <button class="nav-btn active" onclick="switchTab('main', this)">Alle Module & Preise</button>
+        <button class="nav-btn" onclick="switchTab('details', this)">Preisverlauf & Details</button>
+        <button class="nav-btn" onclick="switchTab('alerts', this)">Preisalarm <span class="badge-count" id="alert-badge">0</span></button>
     </div>
-
-    <div class="overview">
-      <div class="overview-item">
-        <span>ÜBERWACHTE MODULE</span>
-        <strong id="totalModules">0</strong>
-      </div>
-      <div class="overview-item">
-        <span>PREISALARME</span>
-        <strong id="totalAlerts">0</strong>
-      </div>
-      <div class="overview-item">
-        <span>SHOP</span>
-        <strong class="shop-label">DCS E-Shop</strong>
-      </div>
-    </div>
-
-    <div class="section-heading">
-      <div>
-        <div class="eyebrow">DEINE SAMMLUNG</div>
-        <h2>Alle Module</h2>
-      </div>
-      <button class="secondary-button" id="addModuleButton">+ Modul hinzufügen</button>
-    </div>
-
-    <div class="toolbar">
-      <div class="search-box">
-        <span>⌕</span>
-        <input id="searchInput" type="search" placeholder="Modul suchen ...">
-      </div>
-      <select id="categoryFilter">
-        <option value="all">Alle Kategorien</option>
-        <option value="Aircraft">Flugzeuge</option>
-        <option value="Helicopter">Hubschrauber</option>
-        <option value="Asset">Erweiterungen</option>
-        <option value="Campaign">Kampagnen</option>
-      </select>
-      <select id="sortFilter">
-        <option value="name">Name A–Z</option>
-        <option value="price-low">Preis aufsteigend</option>
-        <option value="price-high">Preis absteigend</option>
-      </select>
-    </div>
-
-    <div class="module-grid" id="moduleGrid"></div>
-
-    <div class="empty-state" id="emptyState" hidden>
-      <div>⌕</div>
-      <h3>Keine Module gefunden</h3>
-      <p>Versuche einen anderen Suchbegriff oder Filter.</p>
-    </div>
-
-    <div class="disclaimer">
-      Preise in dieser Version sind Beispieldaten und keine bestätigten Live-Shop-Preise.
-    </div>
-  </section>
-
-  <!-- DETAIL VIEW -->
-  <section id="detailView" class="view">
-
-    <button class="back-button" id="backButton">← Zurück zu den Modulen</button>
-
-    <div class="detail-heading">
-      <div>
-        <div class="eyebrow" id="detailCategory">AIRCRAFT</div>
-        <h1 id="detailName">F/A-18C Hornet</h1>
-        <p id="detailDescription">DCS World Module</p>
-      </div>
-      <a class="primary-button shop-button" id="shopLink" href="https://www.digitalcombatsimulator.com/en/shop/modules/" target="_blank" rel="noopener">
-        Im DCS-Shop ansehen ↗
-      </a>
-    </div>
-
-    <div class="detail-stats">
-      <div class="detail-stat">
-        <span>AKTUELLER PREIS</span>
-        <strong id="detailPrice">$79.99</strong>
-      </div>
-      <div class="detail-stat">
-        <span>HISTORISCHER TIEFSTPREIS</span>
-        <strong class="green-text" id="detailLowest">$39.99</strong>
-      </div>
-      <div class="detail-stat">
-        <span>LETZTE AKTUALISIERUNG</span>
-        <strong id="detailUpdated">Noch keine</strong>
-      </div>
-    </div>
-
-    <section class="content-card price-card">
-      <div class="section-heading">
-        <div>
-          <div class="eyebrow">PRICE HISTORY</div>
-          <h2>Preisentwicklung</h2>
+</nav>
+<div class="container">
+    <div id="tab-main" class="tab-section active">
+        <div id="triggered-alerts-box">
+            <h3>Preisalarm ausgelöst! Folgende Module haben deinen Wunschpreis erreicht:</h3>
+            <div id="triggered-alerts-list"></div>
         </div>
-        <select id="detailRange">
-          <option value="30">30 Tage</option>
-          <option value="90">90 Tage</option>
-          <option value="180" selected>6 Monate</option>
-          <option value="365">1 Jahr</option>
-        </select>
-      </div>
-
-      <div class="chart-main-value">
-        <strong id="chartCurrentPrice">$79.99</strong>
-        <span>Preis in USD · Beispieldaten</span>
-      </div>
-
-      <div class="chart-wrapper">
-        <svg id="detailChart" viewBox="0 0 800 260" preserveAspectRatio="none">
-          <g id="chartGrid"></g>
-          <path id="chartArea"></path>
-          <path id="chartLine"></path>
-        </svg>
-      </div>
-      <div class="chart-dates" id="chartDates"></div>
-
-      <div class="chart-legend">
-        <span><i></i> Preisverlauf</span>
-        <span>Historische Daten werden lokal demonstriert</span>
-      </div>
-    </section>
-
-    <div class="detail-bottom">
-      <section class="content-card">
-        <div class="eyebrow">PRICE ANALYSIS</div>
-        <h2>Preisinformationen</h2>
-        <div class="analysis-row">
-          <span>Aktueller Preis</span>
-          <strong id="analysisCurrent">$79.99</strong>
+        <div class="filter-bar">
+            <input type="text" id="search-input" placeholder="Modul suchen (z. B. Hornet, Viper, Syria)..." oninput="renderMainGrid()">
+            <select id="category-filter" onchange="renderMainGrid()">
+                <option value="ALL">Alle Kategorien</option>
+                <option value="Flugzeuge">Flugzeuge</option>
+                <option value="Helikopter">Helikopter</option>
+                <option value="Karten">Karten</option>
+                <option value="Erweiterungen">Erweiterungen</option>
+            </select>
+            <label class="checkbox-label"><input type="checkbox" id="sale-only-filter" onchange="renderMainGrid()"> Nur reduzierte Angebote</label>
         </div>
-        <div class="analysis-row">
-          <span>Bisheriger Tiefstpreis</span>
-          <strong class="green-text" id="analysisLowest">$39.99</strong>
+        <div class="modules-grid" id="modules-grid"></div>
+    </div>
+    <div id="tab-details" class="tab-section">
+        <div class="details-panel">
+            <div style="margin-bottom: 16px;">
+                <label for="detail-module-select"><strong>Modul auswählen: </strong></label>
+                <select id="detail-module-select" style="padding: 8px; font-size: 0.95rem;" onchange="renderDetails(this.value)"></select>
+            </div>
+            <div id="details-content"></div>
         </div>
-        <div class="analysis-row">
-          <span>Unterschied zum Tiefstpreis</span>
-          <strong id="analysisDifference">$40.00</strong>
+    </div>
+    <div id="tab-alerts" class="tab-section">
+        <div class="alert-panel">
+            <h2 style="color: var(--gh-blue); margin-bottom: 12px;">Neuen Preisalarm einrichten</h2>
+            <p style="color: var(--gh-muted); margin-bottom: 16px; font-size: 0.92rem;">Sobald Steam oder der Eagle Dynamics Shop deinen Zielpreis erreicht oder unterbietet, erscheint im Hauptmenü oben eine Benachrichtigung.</p>
+            <div class="alert-form">
+                <select id="alert-module-select"></select>
+                <input type="number" id="alert-target-price" placeholder="Zielpreis in € (z. B. 45.00)" step="0.01" min="1">
+                <button class="btn btn-shop" style="flex: 0 0 auto; padding: 10px 20px;" onclick="addPriceAlert()">Preisalarm speichern</button>
+            </div>
+            <h3 style="margin-bottom: 12px;">Aktive Preisalarme</h3>
+            <table class="alert-list-table">
+                <thead>
+                    <tr>
+                        <th>Modul</th>
+                        <th>Aktueller Bestpreis</th>
+                        <th>Dein Zielpreis</th>
+                        <th>Status</th>
+                        <th>Aktion</th>
+                    </tr>
+                </thead>
+                <tbody id="alerts-table-body"></tbody>
+            </table>
         </div>
-      </section>
-
-      <section class="content-card alarm-create">
-        <div class="eyebrow">PRICE NOTIFICATION</div>
-        <h2>Preisalarm erstellen</h2>
-        <p>Lege fest, bei welchem Preis du benachrichtigt werden möchtest.</p>
-        <form id="alarmForm">
-          <label for="alarmPrice">Dein Wunschpreis (USD)</label>
-          <div class="alarm-input-row">
-            <span>$</span>
-            <input id="alarmPrice" type="number" min="0.01" step="0.01" placeholder="39.99" required>
-          </div>
-          <button type="submit" class="primary-button full-button">Preisalarm speichern</button>
-        </form>
-      </section>
     </div>
-
-  </section>
-
-  <!-- ALERT VIEW -->
-  <section id="alertsView" class="view">
-
-    <div class="hero compact-hero">
-      <div>
-        <div class="eyebrow">PRICE NOTIFICATIONS</div>
-        <h1>Deine <span>Preisalarme.</span></h1>
-        <p>Behalte deine Wunschpreise im Blick.</p>
-      </div>
-      <div class="hero-decoration">↘</div>
-    </div>
-
-    <div class="overview alert-overview">
-      <div class="overview-item">
-        <span>GESAMTE ALARME</span>
-        <strong id="alertTotal">0</strong>
-      </div>
-      <div class="overview-item">
-        <span>AKTIVE ALARME</span>
-        <strong id="activeAlerts">0</strong>
-      </div>
-    </div>
-
-    <div class="section-heading">
-      <div>
-        <div class="eyebrow">YOUR WATCHLIST</div>
-        <h2>Verwaltete Preisalarme</h2>
-      </div>
-    </div>
-
-    <div id="alertList" class="alert-list"></div>
-
-    <div class="empty-state" id="emptyAlerts">
-      <div>♧</div>
-      <h3>Noch keine Preisalarme</h3>
-      <p>Öffne ein Modul und lege deinen persönlichen Wunschpreis fest.</p>
-      <button class="secondary-button" id="goModulesButton">Module ansehen</button>
-    </div>
-
-  </section>
-
-  <footer class="footer">
-    <div>DCS PRICE TRACKER</div>
-    <div>UNOFFICIAL COMMUNITY PROJECT · NOT AFFILIATED WITH EAGLE DYNAMICS</div>
-  </footer>
-
-</main>
-
-<!-- ADD MODULE MODAL -->
-<div class="modal-backdrop" id="addModal">
-  <div class="modal">
-    <button class="modal-close" id="closeModal">×</button>
-    <div class="eyebrow">YOUR COLLECTION</div>
-    <h2>Modul hinzufügen</h2>
-    <form id="addModuleForm">
-      <label for="newModuleName">Modulname</label>
-      <input id="newModuleName" type="text" placeholder="z. B. MiG-29A" required>
-
-      <label for="newModuleCategory">Kategorie</label>
-      <select id="newModuleCategory">
-        <option value="Aircraft">Flugzeug</option>
-        <option value="Helicopter">Hubschrauber</option>
-        <option value="Asset">Erweiterung</option>
-        <option value="Campaign">Kampagne</option>
-      </select>
-
-      <label for="newModulePrice">Preis (USD)</label>
-      <input id="newModulePrice" type="number" min="0.01" step="0.01" placeholder="79.99" required>
-
-      <button type="submit" class="primary-button full-button">Modul hinzufügen</button>
-    </form>
-  </div>
 </div>
+<script>
+    let modulesData = [];
+    let favorites = JSON.parse(localStorage.getItem("dcs_favorites") || "[]");
+    let priceAlerts = JSON.parse(localStorage.getItem("dcs_price_alerts") || "[]");
+    let priceChart = null;
 
-<script src="app.js"></script>
+    async function init() {
+        const statusEl = document.getElementById("api-status");
+        try {
+            const response = await fetch("./data.json?t=" + Date.now());
+            if (!response.ok) throw new Error("data.json noch nicht generiert");
+            modulesData = await response.json();
+            const updated = modulesData[0]?.lastUpdated || "Heute";
+            statusEl.textContent = "Live-Daten aktiv (Stand: " + updated + ")";
+            statusEl.style.background = "#1E8E3E";
+        } catch (err) {
+            statusEl.textContent = "Warte auf ersten GitHub-Action-Lauf (data.json)";
+            statusEl.style.background = "#D93025";
+            return;
+        }
+        populateSelects();
+        renderMainGrid();
+        if (modulesData.length > 0) renderDetails(modulesData[0].id);
+        renderAlerts();
+    }
+
+    function switchTab(tabName, btnElement) {
+        document.querySelectorAll(".tab-section").forEach(sec => sec.classList.remove("active"));
+        document.querySelectorAll(".nav-btn").forEach(btn => btn.classList.remove("active"));
+        document.getElementById("tab-" + tabName).classList.add("active");
+        if (btnElement) btnElement.classList.add("active");
+    }
+
+    function openModuleDetails(moduleId) {
+        document.getElementById("detail-module-select").value = moduleId;
+        renderDetails(moduleId);
+        switchTab("details", document.querySelectorAll(".nav-btn")[1]);
+    }
+
+    function toggleFavorite(moduleId) {
+        favorites = favorites.includes(moduleId)
+            ? favorites.filter(id => id !== moduleId)
+            : [...favorites, moduleId];
+        localStorage.setItem("dcs_favorites", JSON.stringify(favorites));
+        renderMainGrid();
+    }
+
+    function formatEuro(val) {
+        return Number(val).toFixed(2).replace(".", ",") + " €";
+    }
+
+    function renderMainGrid() {
+        const grid = document.getElementById("modules-grid");
+        const searchTerm = document.getElementById("search-input").value.toLowerCase();
+        const categoryFilter = document.getElementById("category-filter").value;
+        const saleOnly = document.getElementById("sale-only-filter").checked;
+
+        let filtered = modulesData.filter(mod => {
+            const matchesSearch = mod.name.toLowerCase().includes(searchTerm);
+            const matchesCategory = categoryFilter === "ALL" || mod.category === categoryFilter;
+            const matchesSale = !saleOnly || mod.discountPercent > 0;
+            return matchesSearch && matchesCategory && matchesSale;
+        });
+
+        filtered.sort((a, b) => (favorites.includes(b.id) ? 1 : 0) - (favorites.includes(a.id) ? 1 : 0));
+        grid.innerHTML = "";
+
+        filtered.forEach(mod => {
+            const isFav = favorites.includes(mod.id);
+            const isSale = mod.discountPercent > 0;
+            const shopClass = mod.bestShop === "Steam" ? "" : "ed";
+            const card = document.createElement("div");
+            card.className = `module-card ${isFav ? "is-favorite" : ""}`;
+            card.innerHTML = `
+                <div class="card-img-wrapper">
+                    <img src="${mod.image}" alt="${mod.name}">
+                    ${isSale ? `<div class="discount-badge">-${mod.discountPercent}% RABATT</div>` : ""}
+                    <button class="fav-btn ${isFav ? "active" : ""}" onclick="toggleFavorite('${mod.id}')">★</button>
+                </div>
+                <div class="card-body">
+                    <div class="category-tag">${mod.category} ${isFav ? "• ★ Favorit" : ""}</div>
+                    <div class="module-title">${mod.name}</div>
+                    <div class="price-box">
+                        <div class="best-price-row">
+                            <span class="best-price ${isSale ? "" : "regular"}">${formatEuro(mod.bestPrice)}</span>
+                            <span class="shop-badge ${shopClass}">bei ${mod.bestShop}</span>
+                        </div>
+                        ${isSale ? `<div class="old-price">Regulär: ${formatEuro(mod.originalPrice)}</div>` : `<div style="font-size:0.8rem; color:#666; margin-top:2px;">Bester aktueller Shop-Preis</div>`}
+                    </div>
+                    <div class="card-actions">
+                        <button class="btn btn-details" onclick="openModuleDetails('${mod.id}')">Details & Verlauf</button>
+                        <a class="btn btn-shop" href="${mod.bestUrl}" target="_blank">Zum Shop ↗</a>
+                    </div>
+                </div>`;
+            grid.appendChild(card);
+        });
+        checkTriggeredAlerts();
+    }
+    function renderDetails(moduleId) {
+        const mod = modulesData.find(m => m.id === moduleId);
+        if (!mod) return;
+        const container = document.getElementById("details-content");
+        const isSale = mod.discountPercent > 0;
+
+        container.innerHTML = `
+            <div class="details-header">
+                <img src="${mod.image}" alt="${mod.name}">
+                <div>
+                    <span class="category-tag">${mod.category}</span>
+                    <h2 style="color: var(--gh-blue); margin: 4px 0 8px 0;">${mod.name}</h2>
+                    <div style="font-size: 1.2rem;">
+                        Aktueller Bestpreis: <strong style="color: var(--gh-green); font-size: 1.5rem;">${formatEuro(mod.bestPrice)}</strong> (${mod.bestShop})
+                        ${isSale ? `<span style="background:var(--gh-green); color:white; padding:3px 8px; border-radius:4px; font-size:0.9rem; margin-left:8px;">-${mod.discountPercent}% Rabatt</span>` : ""}
+                    </div>
+                </div>
+            </div>
+            <h3 style="margin-bottom: 10px;">Direkter Shop-Vergleich</h3>
+            <table class="shop-comparison-table">
+                <thead><tr><th>Shop</th><th>Aktueller Preis</th><th>Status</th><th>Link</th></tr></thead>
+                <tbody>
+                    <tr>
+                        <td><strong>Steam Store</strong></td>
+                        <td><strong>${formatEuro(mod.steamPrice)}</strong></td>
+                        <td>${mod.steamPrice <= mod.edPrice ? '<span style="color:var(--gh-green); font-weight:bold;">✔ Günstigster Anbieter</span>' : 'Teurer als ED'}</td>
+                        <td><a href="${mod.steamUrl}" target="_blank">Auf Steam öffnen ↗</a></td>
+                    </tr>
+                    <tr>
+                        <td><strong>Eagle Dynamics Shop</strong></td>
+                        <td><strong>${formatEuro(mod.edPrice)}</strong></td>
+                        <td>${mod.edPrice < mod.steamPrice ? '<span style="color:var(--gh-green); font-weight:bold;">✔ Günstigster Anbieter</span>' : 'Vergleichspreis'}</td>
+                        <td><a href="${mod.edUrl}" target="_blank">Im ED Shop öffnen ↗</a></td>
+                    </tr>
+                </tbody>
+            </table>
+            <h3 style="margin-bottom: 12px;">Preisverlauf (Steam vs. Eagle Dynamics)</h3>
+            <div class="chart-container"><canvas id="priceHistoryChart"></canvas></div>`;
+
+        const ctx = document.getElementById("priceHistoryChart").getContext("2d");
+        if (priceChart) priceChart.destroy();
+        priceChart = new Chart(ctx, {
+            type: "line",
+            data: {
+                labels: mod.history.map(h => h.date),
+                datasets: [
+                    { label: "Steam Store (€)", data: mod.history.map(h => h.steam), borderColor: "#00529B", backgroundColor: "rgba(0, 82, 155, 0.1)", borderWidth: 3, tension: 0.2, fill: true },
+                    { label: "Eagle Dynamics (€)", data: mod.history.map(h => h.ed), borderColor: "#FF6600", borderWidth: 3, tension: 0.2, fill: false }
+                ]
+            },
+            options: { responsive: true, maintainAspectRatio: false, scales: { y: { ticks: { callback: v => v + " €" } } } }
+        });
+    }
+
+    function populateSelects() {
+        const detailSelect = document.getElementById("detail-module-select");
+        const alertSelect = document.getElementById("alert-module-select");
+        detailSelect.innerHTML = "";
+        alertSelect.innerHTML = "";
+        modulesData.forEach(mod => {
+            detailSelect.innerHTML += `<option value="${mod.id}">${mod.name}</option>`;
+            alertSelect.innerHTML += `<option value="${mod.id}">${mod.name} (Aktuell: ${formatEuro(mod.bestPrice)})</option>`;
+        });
+    }
+
+    function addPriceAlert() {
+        const moduleId = document.getElementById("alert-module-select").value;
+        const targetPrice = parseFloat(document.getElementById("alert-target-price").value);
+        if (isNaN(targetPrice) || targetPrice <= 0) return alert("Bitte gültigen Preis eingeben.");
+        priceAlerts = [...priceAlerts.filter(a => a.moduleId !== moduleId), { moduleId, targetPrice }];
+        localStorage.setItem("dcs_price_alerts", JSON.stringify(priceAlerts));
+        document.getElementById("alert-target-price").value = "";
+        renderAlerts();
+        checkTriggeredAlerts();
+    }
+
+    function removePriceAlert(moduleId) {
+        priceAlerts = priceAlerts.filter(a => a.moduleId !== moduleId);
+        localStorage.setItem("dcs_price_alerts", JSON.stringify(priceAlerts));
+        renderAlerts();
+        checkTriggeredAlerts();
+    }
+
+    function renderAlerts() {
+        const tbody = document.getElementById("alerts-table-body");
+        document.getElementById("alert-badge").textContent = priceAlerts.length;
+        tbody.innerHTML = priceAlerts.length === 0 ? `<tr><td colspan="5">Noch keine Preisalarme eingerichtet.</td></tr>` : "";
+        priceAlerts.forEach(alertItem => {
+            const mod = modulesData.find(m => m.id === alertItem.moduleId);
+            if (!mod) return;
+            const isHit = mod.bestPrice <= alertItem.targetPrice;
+            tbody.innerHTML += `
+                <tr>
+                    <td><strong>${mod.name}</strong></td>
+                    <td>${formatEuro(mod.bestPrice)} (${mod.bestShop})</td>
+                    <td><strong>${formatEuro(alertItem.targetPrice)}</strong></td>
+                    <td>${isHit ? '<span style="background:var(--gh-green-bg); color:var(--gh-green); padding:4px 8px; border-radius:4px; font-weight:bold;">✔ Zielpreis erreicht!</span>' : 'Wartet auf Preissenkung'}</td>
+                    <td><button class="btn-danger" onclick="removePriceAlert('${mod.id}')">Löschen</button></td>
+                </tr>`;
+        });
+    }
+
+    function checkTriggeredAlerts() {
+        const box = document.getElementById("triggered-alerts-box");
+        const list = document.getElementById("triggered-alerts-list");
+        list.innerHTML = "";
+        const hits = priceAlerts.filter(a => {
+            const mod = modulesData.find(m => m.id === a.moduleId);
+            return mod && mod.bestPrice <= a.targetPrice;
+        });
+        if (hits.length > 0) {
+            box.style.display = "block";
+            hits.forEach(hit => {
+                const mod = modulesData.find(m => m.id === hit.moduleId);
+                list.innerHTML += `<div class="alert-hit-item"><span><strong>${mod.name}</strong> kostet aktuell <strong>${formatEuro(mod.bestPrice)}</strong> bei ${mod.bestShop} (Alarm: ${formatEuro(hit.targetPrice)})</span><a href="${mod.bestUrl}" target="_blank" style="color:var(--gh-blue); font-weight:bold;">Zum Shop ↗</a></div>`;
+            });
+        } else {
+            box.style.display = "none";
+        }
+    }
+
+    init();
+</script>
 </body>
 </html>
