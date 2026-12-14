@@ -9,6 +9,10 @@ DATA_FILE = "data.json"
 STEAM_BASE = "https://store." + "steampowered.com"
 ED_BASE = "https://www." + "digitalcombatsimulator.com"
 
+# Optional: Trage hier deinen eigenen geheimen ntfy.sh Kanalnamen ein (z.B. "jonas-dcs-alarm-99")
+# und abonniere ihn in der kostenlosen "ntfy" App auf dem iPad/iPhone für echte Push-Nachrichten bei Sales!
+NTFY_TOPIC = ""
+
 MODULES = [
     # --- FLUGZEUGE (PLANES) ---
     {"id": "fa18c", "name": "DCS: F/A-18C Hornet", "category": "Flugzeuge", "ed_path": "/en/shop/modules/hornet/", "ed_usd": 79.99, "keywords": ["f/a-18c"]},
@@ -71,28 +75,16 @@ def get_usd_to_eur_rate():
     except Exception:
         return 0.92
 
-def parse_euro_string(text):
+def parse_euro_string(text, pick_first=False):
     if not text:
         return 0.0
     matches = re.findall(r"(\d+)[,.](\d{2})\s*€", text)
     if matches:
-        # Letzter Preis im Text ist bei Steam-Rabatten immer der aktuelle Endpreis
-        euros, cents = matches[-1]
-        return float(f"{euros}.{cents}")
-    return 0.0
-
-def parse_original_euro_string(text):
-    if not text:
-        return 0.0
-    matches = re.findall(r"(\d+)[,.](\d{2})\s*€", text)
-    if matches:
-        # Erster Preis ist der ursprüngliche Preis vor Rabatt
-        euros, cents = matches[0]
+        euros, cents = matches[0] if pick_first else matches[-1]
         return float(f"{euros}.{cents}")
     return 0.0
 
 def fetch_steam_search_catalog():
-    """Holt alle DCS-DLCs inklusive echten DE-Euro-Preisen & Rabatten über die Steam-Store-Suche."""
     catalog = {}
     headers = {"User-Agent": "Mozilla/5.0"}
     for start in range(0, 200, 100):
@@ -107,7 +99,6 @@ def fetch_steam_search_catalog():
                     continue
                 title = title_el.get_text(strip=True)
                 title_lower = title.lower()
-
                 if "campaign" in title_lower or "kampagne" in title_lower:
                     continue
 
@@ -115,9 +106,9 @@ def fetch_steam_search_catalog():
                 price_el = row.find("div", class_="search_price_discount_combined")
                 price_text = price_el.get_text(" ", strip=True) if price_el else ""
 
-                final_price = parse_euro_string(price_text)
-                orig_price = parse_original_euro_string(price_text)
-                header_img = f"https://steamstatic.com{app_id}/header.jpg" if app_id else ""
+                final_price = parse_euro_string(price_text, pick_first=False)
+                orig_price = parse_euro_string(price_text, pick_first=True)
+                header_img = f"https://shared.akamai." + f"https://steamstatic.com{app_id}/header.jpg" if app_id else ""
 
                 catalog[title_lower] = {
                     "app_id": app_id,
@@ -161,12 +152,27 @@ def fetch_ed_details(ed_url, default_usd, usd_eur_rate):
 
     return round(price_usd * usd_eur_rate, 2), ed_image
 
+def send_push_notification(sale_hits):
+    if not NTFY_TOPIC or not sale_hits:
+        return
+    try:
+        msg = "Aktuelle DCS Angebote:\n" + "\n".join(sale_hits[:8])
+        requests.post(
+            f"https://ntfy.sh{NTFY_TOPIC}",
+            data=msg.encode("utf-8"),
+            headers={"Title": "DCS Sale Radar aktiv!", "Tags": "airplane,moneybag"},
+            timeout=6
+        )
+    except Exception as e:
+        print(f"Push Fehler: {e}")
+
 def main():
     existing = load_existing()
     today = datetime.now().strftime("%d.%m.%Y")
     usd_eur = get_usd_to_eur_rate()
     steam_catalog = fetch_steam_search_catalog()
     output = []
+    sale_hits = []
 
     for mod in MODULES:
         ed_full_url = ED_BASE + mod["ed_path"]
@@ -190,9 +196,12 @@ def main():
             best_url = ed_full_url
 
         discount_percent = round(((original_price - best_price) / original_price) * 100) if original_price > best_price else 0
+        if discount_percent > 0:
+            sale_hits.append(f"- {mod['name']}: {best_price:.2f} € (-{discount_percent}%)")
 
         mod_id = mod["id"]
-        old_history = existing.get(mod_id, {}).get("history", [])
+        prev_item = existing.get(mod_id, {})
+        old_history = prev_item.get("history", [])
         if not old_history:
             old_history = [{"date": "Start-Ref.", "steam": original_price, "ed": ed_price}]
 
@@ -200,6 +209,12 @@ def main():
             old_history[-1] = {"date": today, "steam": steam_price, "ed": ed_price}
         else:
             old_history.append({"date": today, "steam": steam_price, "ed": ed_price})
+
+        # Allzeit-Tief & Durchschnitt berechnen
+        prev_atl = prev_item.get("allTimeLow", best_price)
+        all_time_low = round(min(prev_atl, best_price), 2)
+        hist_min_values = [min(h["steam"], h["ed"]) for h in old_history[-30:]]
+        avg_price = round(sum(hist_min_values) / len(hist_min_values), 2)
 
         output.append({
             "id": mod_id,
@@ -216,12 +231,16 @@ def main():
             "steamUrl": steam_url,
             "edUrl": ed_full_url,
             "discountPercent": discount_percent,
+            "allTimeLow": all_time_low,
+            "avgPrice": avg_price,
             "lastUpdated": today,
-            "history": old_history[-15:]
+            "history": old_history[-30:]
         })
 
     with open(DATA_FILE, "w", encoding="utf-8") as f:
         json.dump(output, f, indent=2, ensure_ascii=False)
+
+    send_push_notification(sale_hits)
 
 if __name__ == "__main__":
     main()
