@@ -153,7 +153,7 @@
         return new Promise((resolve) => {
             if (window.Chart) return resolve();
             const s = document.createElement("script");
-            s.src = "https://jsdelivr.net" + "/npm/chart.js";
+            s.src = "https://cdn." + "jsdelivr.net/npm/chart.js";
             s.onload = resolve;
             s.onerror = resolve;
             document.head.appendChild(s);
