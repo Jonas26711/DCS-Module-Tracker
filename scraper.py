@@ -154,7 +154,6 @@ def main():
         steam = match_steam_dlc(mod["keywords"], dlc_catalog)
         ed_price, ed_image = fetch_ed_details(ed_full_url, mod["ed_usd"], usd_eur)
 
-        fallback_eur = round(mod["ed_usd"] * usd_eur, 2)
         steam_price = steam["price"] if steam and steam["price"] > 0 else ed_price
         original_price = steam["original_price"] if steam and steam["original_price"] > 0 else max(steam_price, ed_price)
 
