@@ -1,0 +1,254 @@
+[
+  {
+    "id": "fa18c",
+    "name": "DCS: F/A-18C Hornet",
+    "category": "Flugzeuge",
+    "image": "",
+    "steamPrice": 73.99,
+    "edPrice": 73.99,
+    "originalPrice": 73.99,
+    "bestPrice": 73.99,
+    "bestShop": "Steam",
+    "bestUrl": "https://steampowered.com411950/",
+    "steamUrl": "https://steampowered.com411950/",
+    "edUrl": "https://digitalcombatsimulator.com",
+    "discountPercent": 0,
+    "lastUpdated": "14.12.2026",
+    "history": [
+      {
+        "date": "Start-Ref.",
+        "steam": 73.99,
+        "ed": 73.99
+      },
+      {
+        "date": "14.12.2026",
+        "steam": 73.99,
+        "ed": 73.99
+      }
+    ]
+  },
+  {
+    "id": "f16c",
+    "name": "DCS: F-16C Viper",
+    "category": "Flugzeuge",
+    "image": "",
+    "steamPrice": 73.99,
+    "edPrice": 73.99,
+    "originalPrice": 73.99,
+    "bestPrice": 73.99,
+    "bestShop": "Steam",
+    "bestUrl": "https://steampowered.com1090850/",
+    "steamUrl": "https://steampowered.com1090850/",
+    "edUrl": "https://digitalcombatsimulator.com",
+    "discountPercent": 0,
+    "lastUpdated": "14.12.2026",
+    "history": [
+      {
+        "date": "Start-Ref.",
+        "steam": 73.99,
+        "ed": 73.99
+      },
+      {
+        "date": "14.12.2026",
+        "steam": 73.99,
+        "ed": 73.99
+      }
+    ]
+  },
+  {
+    "id": "ah64d",
+    "name": "DCS: AH-64D Apache",
+    "category": "Helikopter",
+    "image": "",
+    "steamPrice": 73.99,
+    "edPrice": 73.99,
+    "originalPrice": 73.99,
+    "bestPrice": 73.99,
+    "bestShop": "Steam",
+    "bestUrl": "https://steampowered.com1770580/",
+    "steamUrl": "https://steampowered.com1770580/",
+    "edUrl": "https://digitalcombatsimulator.com",
+    "discountPercent": 0,
+    "lastUpdated": "14.12.2026",
+    "history": [
+      {
+        "date": "Start-Ref.",
+        "steam": 73.99,
+        "ed": 73.99
+      },
+      {
+        "date": "14.12.2026",
+        "steam": 73.99,
+        "ed": 73.99
+      }
+    ]
+  },
+  {
+    "id": "f14",
+    "name": "DCS: F-14 Tomcat",
+    "category": "Flugzeuge",
+    "image": "",
+    "steamPrice": 73.99,
+    "edPrice": 73.99,
+    "originalPrice": 73.99,
+    "bestPrice": 73.99,
+    "bestShop": "Steam",
+    "bestUrl": "https://steampowered.com411893/",
+    "steamUrl": "https://steampowered.com411893/",
+    "edUrl": "https://digitalcombatsimulator.com",
+    "discountPercent": 0,
+    "lastUpdated": "14.12.2026",
+    "history": [
+      {
+        "date": "Start-Ref.",
+        "steam": 73.99,
+        "ed": 73.99
+      },
+      {
+        "date": "14.12.2026",
+        "steam": 73.99,
+        "ed": 73.99
+      }
+    ]
+  },
+  {
+    "id": "f4e",
+    "name": "DCS: F-4E Phantom II",
+    "category": "Flugzeuge",
+    "image": "",
+    "steamPrice": 73.99,
+    "edPrice": 73.99,
+    "originalPrice": 73.99,
+    "bestPrice": 73.99,
+    "bestShop": "Steam",
+    "bestUrl": "https://steampowered.com2569580/",
+    "steamUrl": "https://steampowered.com2569580/",
+    "edUrl": "https://digitalcombatsimulator.com",
+    "discountPercent": 0,
+    "lastUpdated": "14.12.2026",
+    "history": [
+      {
+        "date": "Start-Ref.",
+        "steam": 73.99,
+        "ed": 73.99
+      },
+      {
+        "date": "14.12.2026",
+        "steam": 73.99,
+        "ed": 73.99
+      }
+    ]
+  },
+  {
+    "id": "syria",
+    "name": "DCS: Syria Map",
+    "category": "Karten",
+    "image": "",
+    "steamPrice": 55.49,
+    "edPrice": 55.49,
+    "originalPrice": 55.49,
+    "bestPrice": 55.49,
+    "bestShop": "Steam",
+    "bestUrl": "https://steampowered.com1120300/",
+    "steamUrl": "https://steampowered.com1120300/",
+    "edUrl": "https://digitalcombatsimulator.com",
+    "discountPercent": 0,
+    "lastUpdated": "14.12.2026",
+    "history": [
+      {
+        "date": "Start-Ref.",
+        "steam": 55.49,
+        "ed": 55.49
+      },
+      {
+        "date": "14.12.2026",
+        "steam": 55.49,
+        "ed": 55.49
+      }
+    ]
+  },
+  {
+    "id": "supercarrier",
+    "name": "DCS: Supercarrier",
+    "category": "Erweiterungen",
+    "image": "",
+    "steamPrice": 45.99,
+    "edPrice": 45.99,
+    "originalPrice": 45.99,
+    "bestPrice": 45.99,
+    "bestShop": "Steam",
+    "bestUrl": "https://steampowered.com1120301/",
+    "steamUrl": "https://steampowered.com1120301/",
+    "edUrl": "https://digitalcombatsimulator.com",
+    "discountPercent": 0,
+    "lastUpdated": "14.12.2026",
+    "history": [
+      {
+        "date": "Start-Ref.",
+        "steam": 45.99,
+        "ed": 45.99
+      },
+      {
+        "date": "14.12.2026",
+        "steam": 45.99,
+        "ed": 45.99
+      }
+    ]
+  },
+  {
+    "id": "mi24p",
+    "name": "DCS: Mi-24P Hind",
+    "category": "Helikopter",
+    "image": "",
+    "steamPrice": 64.99,
+    "edPrice": 64.99,
+    "originalPrice": 64.99,
+    "bestPrice": 64.99,
+    "bestShop": "Steam",
+    "bestUrl": "https://steampowered.com1514530/",
+    "steamUrl": "https://steampowered.com1514530/",
+    "edUrl": "https://digitalcombatsimulator.com",
+    "discountPercent": 0,
+    "lastUpdated": "14.12.2026",
+    "history": [
+      {
+        "date": "Start-Ref.",
+        "steam": 64.99,
+        "ed": 64.99
+      },
+      {
+        "date": "14.12.2026",
+        "steam": 64.99,
+        "ed": 64.99
+      }
+    ]
+  },
+  {
+    "id": "persiangulf",
+    "name": "DCS: Persian Gulf Map",
+    "category": "Karten",
+    "image": "",
+    "steamPrice": 45.99,
+    "edPrice": 45.99,
+    "originalPrice": 45.99,
+    "bestPrice": 45.99,
+    "bestShop": "Steam",
+    "bestUrl": "https://steampowered.com411951/",
+    "steamUrl": "https://steampowered.com411951/",
+    "edUrl": "https://digitalcombatsimulator.com",
+    "discountPercent": 0,
+    "lastUpdated": "14.12.2026",
+    "history": [
+      {
+        "date": "Start-Ref.",
+        "steam": 45.99,
+        "ed": 45.99
+      },
+      {
+        "date": "14.12.2026",
+        "steam": 45.99,
+        "ed": 45.99
+      }
+    ]
+  }
+]
