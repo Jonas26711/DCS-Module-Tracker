@@ -95,7 +95,7 @@ def fetch_steam_search_catalog():
     """Holt alle DCS-DLCs inklusive echten DE-Euro-Preisen & Rabatten über die Steam-Store-Suche."""
     catalog = {}
     headers = {"User-Agent": "Mozilla/5.0"}
-    for start in:
+    for start in range(0, 200, 100):
         url = f"{STEAM_BASE}/search/results/?query&start={start}&count=100&term=DCS%3A&category1=21&cc=de&l=german&infinite=1"
         try:
             res = requests.get(url, headers=headers, timeout=12).json()
