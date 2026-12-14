@@ -4,325 +4,274 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="theme-color" content="#0b111b">
+  <meta name="theme-color" content="#101a29">
   <title>DCS Module Price Tracker</title>
-  <link rel="stylesheet" href="style.css">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-<div class="app-shell">
+<header class="header">
+  <a class="brand" href="#" id="homeButton">
+    <span class="brand-logo"><span>✈</span></span>
+    <span>DCS <b>PRICE TRACKER</b></span>
+  </a>
 
-  <aside class="sidebar" id="sidebar">
-    <div class="brand">
-      <div class="brand-icon">DCS</div>
+  <nav class="main-nav">
+    <button class="nav-link active" data-view="modules">Module</button>
+    <button class="nav-link" data-view="alerts">
+      Preisalarme <span class="nav-count" id="navAlertCount">0</span>
+    </button>
+  </nav>
+
+  <div class="header-right">
+    <span class="connection"><i></i> DEMO</span>
+  </div>
+</header>
+
+<main class="container">
+
+  <!-- MODULE VIEW -->
+  <section id="modulesView" class="view active">
+
+    <div class="hero">
       <div>
-        <div class="brand-name">MODULE TRACKER</div>
-        <div class="brand-sub">PRICE INTELLIGENCE</div>
+        <div class="eyebrow">DIGITAL COMBAT SIMULATOR</div>
+        <h1>Finde den richtigen<br><span>Zeitpunkt zum Kaufen.</span></h1>
+        <p>Behalte die Preise deiner DCS-Module im Blick und verpasse keine Angebote mehr.</p>
+      </div>
+      <div class="hero-decoration">DCS</div>
+    </div>
+
+    <div class="overview">
+      <div class="overview-item">
+        <span>ÜBERWACHTE MODULE</span>
+        <strong id="totalModules">0</strong>
+      </div>
+      <div class="overview-item">
+        <span>PREISALARME</span>
+        <strong id="totalAlerts">0</strong>
+      </div>
+      <div class="overview-item">
+        <span>SHOP</span>
+        <strong class="shop-label">DCS E-Shop</strong>
       </div>
     </div>
 
-    <div class="nav-label">COMMAND CENTER</div>
-
-    <nav class="navigation">
-      <button class="nav-item active" data-page="dashboard">
-        <span class="nav-icon">◫</span>
-        Dashboard
-      </button>
-      <button class="nav-item" data-page="modules">
-        <span class="nav-icon">✈</span>
-        Module & Preise
-      </button>
-      <button class="nav-item" data-page="history">
-        <span class="nav-icon">⌁</span>
-        Preisverläufe
-      </button>
-      <button class="nav-item" data-page="alerts">
-        <span class="nav-icon">♧</span>
-        Preisalarme
-      </button>
-    </nav>
-
-    <div class="nav-label settings-label">SYSTEM</div>
-
-    <nav class="navigation">
-      <button class="nav-item" data-page="settings">
-        <span class="nav-icon">⚙</span>
-        Einstellungen
-      </button>
-    </nav>
-
-    <div class="sidebar-bottom">
-      <div class="connection-indicator">
-        <span class="status-dot"></span>
-        <div>
-          <div class="connection-title">SYSTEM READY</div>
-          <div class="connection-sub">Frontend initialized</div>
-        </div>
+    <div class="section-heading">
+      <div>
+        <div class="eyebrow">DEINE SAMMLUNG</div>
+        <h2>Alle Module</h2>
       </div>
-      <div class="version">DCS MPT · VERSION 1.0.0</div>
+      <button class="secondary-button" id="addModuleButton">+ Modul hinzufügen</button>
     </div>
-  </aside>
 
-  <main class="main-content">
-
-    <header class="topbar">
-      <button class="mobile-menu" id="menuToggle">☰</button>
-
-      <div class="breadcrumb">
-        <span>COMMAND CENTER</span>
-        <span class="breadcrumb-separator">/</span>
-        <strong id="pageName">DASHBOARD</strong>
+    <div class="toolbar">
+      <div class="search-box">
+        <span>⌕</span>
+        <input id="searchInput" type="search" placeholder="Modul suchen ...">
       </div>
+      <select id="categoryFilter">
+        <option value="all">Alle Kategorien</option>
+        <option value="Aircraft">Flugzeuge</option>
+        <option value="Helicopter">Hubschrauber</option>
+        <option value="Asset">Erweiterungen</option>
+        <option value="Campaign">Kampagnen</option>
+      </select>
+      <select id="sortFilter">
+        <option value="name">Name A–Z</option>
+        <option value="price-low">Preis aufsteigend</option>
+        <option value="price-high">Preis absteigend</option>
+      </select>
+    </div>
 
-      <div class="topbar-right">
-        <div class="live-status">
-          <span class="status-dot"></span>
-          DEMO MODE
-        </div>
-        <div class="user-avatar">P</div>
+    <div class="module-grid" id="moduleGrid"></div>
+
+    <div class="empty-state" id="emptyState" hidden>
+      <div>⌕</div>
+      <h3>Keine Module gefunden</h3>
+      <p>Versuche einen anderen Suchbegriff oder Filter.</p>
+    </div>
+
+    <div class="disclaimer">
+      Preise in dieser Version sind Beispieldaten und keine bestätigten Live-Shop-Preise.
+    </div>
+  </section>
+
+  <!-- DETAIL VIEW -->
+  <section id="detailView" class="view">
+
+    <button class="back-button" id="backButton">← Zurück zu den Modulen</button>
+
+    <div class="detail-heading">
+      <div>
+        <div class="eyebrow" id="detailCategory">AIRCRAFT</div>
+        <h1 id="detailName">F/A-18C Hornet</h1>
+        <p id="detailDescription">DCS World Module</p>
       </div>
-    </header>
+      <a class="primary-button shop-button" id="shopLink" href="https://www.digitalcombatsimulator.com/en/shop/modules/" target="_blank" rel="noopener">
+        Im DCS-Shop ansehen ↗
+      </a>
+    </div>
 
-    <section class="page-content">
+    <div class="detail-stats">
+      <div class="detail-stat">
+        <span>AKTUELLER PREIS</span>
+        <strong id="detailPrice">$79.99</strong>
+      </div>
+      <div class="detail-stat">
+        <span>HISTORISCHER TIEFSTPREIS</span>
+        <strong class="green-text" id="detailLowest">$39.99</strong>
+      </div>
+      <div class="detail-stat">
+        <span>LETZTE AKTUALISIERUNG</span>
+        <strong id="detailUpdated">Noch keine</strong>
+      </div>
+    </div>
 
-      <div class="page-heading">
+    <section class="content-card price-card">
+      <div class="section-heading">
         <div>
-          <div class="eyebrow">DIGITAL COMBAT SIMULATOR · PRICE MONITORING</div>
-          <h1 id="pageTitle">COMMAND DASHBOARD</h1>
-          <p id="pageDescription">
-            Alle wichtigen Informationen zu deinen DCS-Modulen.
-          </p>
+          <div class="eyebrow">PRICE HISTORY</div>
+          <h2>Preisentwicklung</h2>
         </div>
-
-        <div class="heading-date">
-          <span class="date-label">SYSTEM DATE</span>
-          <strong id="currentDate">--.--.----</strong>
-        </div>
+        <select id="detailRange">
+          <option value="30">30 Tage</option>
+          <option value="90">90 Tage</option>
+          <option value="180" selected>6 Monate</option>
+          <option value="365">1 Jahr</option>
+        </select>
       </div>
 
-      <div class="demo-notice">
-        <span>ⓘ</span>
-        <div>
-          <strong>DEMO ENVIRONMENT</strong>
-          <p>Aktuell werden Beispieldaten angezeigt. Die automatische Preisabfrage wird in einer späteren Entwicklungsphase aktiviert.</p>
+      <div class="chart-main-value">
+        <strong id="chartCurrentPrice">$79.99</strong>
+        <span>Preis in USD · Beispieldaten</span>
+      </div>
+
+      <div class="chart-wrapper">
+        <svg id="detailChart" viewBox="0 0 800 260" preserveAspectRatio="none">
+          <g id="chartGrid"></g>
+          <path id="chartArea"></path>
+          <path id="chartLine"></path>
+        </svg>
+      </div>
+      <div class="chart-dates" id="chartDates"></div>
+
+      <div class="chart-legend">
+        <span><i></i> Preisverlauf</span>
+        <span>Historische Daten werden lokal demonstriert</span>
+      </div>
+    </section>
+
+    <div class="detail-bottom">
+      <section class="content-card">
+        <div class="eyebrow">PRICE ANALYSIS</div>
+        <h2>Preisinformationen</h2>
+        <div class="analysis-row">
+          <span>Aktueller Preis</span>
+          <strong id="analysisCurrent">$79.99</strong>
         </div>
-      </div>
-
-      <div class="stats-grid">
-        <article class="stat-card">
-          <div class="stat-top">
-            <span>TRACKED MODULES</span>
-            <span class="stat-icon">✈</span>
-          </div>
-          <div class="stat-value" id="moduleCount">08</div>
-          <div class="stat-description">Module im Monitoring</div>
-        </article>
-
-        <article class="stat-card">
-          <div class="stat-top">
-            <span>ACTIVE DEALS</span>
-            <span class="stat-icon green">↘</span>
-          </div>
-          <div class="stat-value" id="dealCount">03</div>
-          <div class="stat-description">Beispielhafte Angebote</div>
-        </article>
-
-        <article class="stat-card">
-          <div class="stat-top">
-            <span>PRICE ALERTS</span>
-            <span class="stat-icon orange">♧</span>
-          </div>
-          <div class="stat-value" id="alertCount">03</div>
-          <div class="stat-description">Eingerichtete Preisalarme</div>
-        </article>
-
-        <article class="stat-card">
-          <div class="stat-top">
-            <span>LAST UPDATE</span>
-            <span class="stat-icon blue">⟳</span>
-          </div>
-          <div class="stat-value update-value">NOT SYNCED</div>
-          <div class="stat-description">Noch keine Shop-Abfrage</div>
-        </article>
-      </div>
-
-      <div class="dashboard-grid">
-
-        <section class="panel chart-panel">
-          <div class="panel-heading">
-            <div>
-              <div class="panel-kicker">MARKET ANALYSIS</div>
-              <h2>PRICE DEVELOPMENT</h2>
-            </div>
-            <select id="chartRange" class="dark-select">
-              <option value="30">30 DAYS</option>
-              <option value="90">90 DAYS</option>
-              <option value="180" selected>6 MONTHS</option>
-              <option value="365">1 YEAR</option>
-            </select>
-          </div>
-
-          <div class="chart-summary">
-            <div>
-              <span class="muted-label">SELECTED MODULE</span>
-              <strong id="chartModule">F/A-18C HORNET</strong>
-            </div>
-            <div class="chart-price">
-              <strong id="chartPrice">$79.99</strong>
-              <span>DEMO VALUE</span>
-            </div>
-          </div>
-
-          <div class="chart-container">
-            <div class="chart-y-labels">
-              <span>$100</span>
-              <span>$75</span>
-              <span>$50</span>
-              <span>$25</span>
-            </div>
-            <svg id="priceChart" viewBox="0 0 700 230" preserveAspectRatio="none">
-              <defs>
-                <linearGradient id="chartFill" x1="0" x2="0" y1="0" y2="1">
-                  <stop offset="0%" stop-color="#35b8a0" stop-opacity=".25"/>
-                  <stop offset="100%" stop-color="#35b8a0" stop-opacity="0"/>
-                </linearGradient>
-              </defs>
-              <g class="chart-grid">
-                <line x1="0" y1="10" x2="700" y2="10"/>
-                <line x1="0" y1="80" x2="700" y2="80"/>
-                <line x1="0" y1="150" x2="700" y2="150"/>
-                <line x1="0" y1="220" x2="700" y2="220"/>
-              </g>
-              <path class="chart-area" d="M0 55 L100 55 L200 115 L300 115 L400 80 L500 170 L600 170 L700 120 L700 220 L0 220 Z"/>
-              <path class="chart-line" d="M0 55 L100 55 L200 115 L300 115 L400 80 L500 170 L600 170 L700 120"/>
-            </svg>
-          </div>
-
-          <div class="chart-x-labels">
-            <span>JUL</span>
-            <span>AUG</span>
-            <span>SEP</span>
-            <span>OCT</span>
-            <span>NOV</span>
-            <span>DEC</span>
-          </div>
-
-          <div class="chart-legend">
-            <span><i class="legend-dot"></i> DEMO PRICE HISTORY</span>
-            <span>ILLUSTRATIVE DATA</span>
-          </div>
-        </section>
-
-        <section class="panel market-panel">
-          <div class="panel-heading">
-            <div>
-              <div class="panel-kicker">MARKET OVERVIEW</div>
-              <h2>TRACKING STATUS</h2>
-            </div>
-            <span class="small-tag">DEMO</span>
-          </div>
-
-          <div class="market-row">
-            <div class="market-icon">✈</div>
-            <div class="market-info">
-              <strong>F/A-18C Hornet</strong>
-              <span>Multirole Fighter</span>
-            </div>
-            <span class="market-status status-green">ACTIVE</span>
-          </div>
-
-          <div class="market-row">
-            <div class="market-icon">◈</div>
-            <div class="market-info">
-              <strong>F-16C Viper</strong>
-              <span>Multirole Fighter</span>
-            </div>
-            <span class="market-status status-green">ACTIVE</span>
-          </div>
-
-          <div class="market-row">
-            <div class="market-icon">✈</div>
-            <div class="market-info">
-              <strong>F-15E Strike Eagle</strong>
-              <span>Strike Fighter</span>
-            </div>
-            <span class="market-status status-green">ACTIVE</span>
-          </div>
-
-          <div class="market-row">
-            <div class="market-icon">◈</div>
-            <div class="market-info">
-              <strong>AH-64D Apache</strong>
-              <span>Attack Helicopter</span>
-            </div>
-            <span class="market-status status-green">ACTIVE</span>
-          </div>
-
-          <button class="text-button" data-navigate="modules">
-            VIEW ALL MODULES →
-          </button>
-        </section>
-      </div>
-
-      <section class="panel modules-panel">
-        <div class="panel-heading">
-          <div>
-            <div class="panel-kicker">MONITORED PRODUCTS</div>
-            <h2>MODULE OVERVIEW</h2>
-          </div>
-          <button class="outline-button" data-navigate="modules">
-            ALL MODULES →
-          </button>
+        <div class="analysis-row">
+          <span>Bisheriger Tiefstpreis</span>
+          <strong class="green-text" id="analysisLowest">$39.99</strong>
         </div>
-
-        <div class="table-wrapper">
-          <table>
-            <thead>
-              <tr>
-                <th>MODULE</th>
-                <th>CATEGORY</th>
-                <th>CURRENT PRICE</th>
-                <th>LOWEST PRICE</th>
-                <th>STATUS</th>
-              </tr>
-            </thead>
-            <tbody id="moduleTable">
-              <tr>
-                <td><strong>F/A-18C Hornet</strong></td>
-                <td>Aircraft</td>
-                <td>$79.99</td>
-                <td>$39.99</td>
-                <td><span class="table-status">MONITORING</span></td>
-              </tr>
-              <tr>
-                <td><strong>F-16C Viper</strong></td>
-                <td>Aircraft</td>
-                <td>$79.99</td>
-                <td>$39.99</td>
-                <td><span class="table-status">MONITORING</span></td>
-              </tr>
-              <tr>
-                <td><strong>Supercarrier</strong></td>
-                <td>Asset</td>
-                <td>$49.99</td>
-                <td>$24.99</td>
-                <td><span class="table-status">MONITORING</span></td>
-              </tr>
-            </tbody>
-          </table>
+        <div class="analysis-row">
+          <span>Unterschied zum Tiefstpreis</span>
+          <strong id="analysisDifference">$40.00</strong>
         </div>
       </section>
 
-      <footer class="footer">
-        <span>DCS MODULE PRICE TRACKER</span>
-        <span>UNOFFICIAL COMMUNITY PROJECT · NOT AFFILIATED WITH EAGLE DYNAMICS</span>
-      </footer>
+      <section class="content-card alarm-create">
+        <div class="eyebrow">PRICE NOTIFICATION</div>
+        <h2>Preisalarm erstellen</h2>
+        <p>Lege fest, bei welchem Preis du benachrichtigt werden möchtest.</p>
+        <form id="alarmForm">
+          <label for="alarmPrice">Dein Wunschpreis (USD)</label>
+          <div class="alarm-input-row">
+            <span>$</span>
+            <input id="alarmPrice" type="number" min="0.01" step="0.01" placeholder="39.99" required>
+          </div>
+          <button type="submit" class="primary-button full-button">Preisalarm speichern</button>
+        </form>
+      </section>
+    </div>
 
-    </section>
-  </main>
+  </section>
+
+  <!-- ALERT VIEW -->
+  <section id="alertsView" class="view">
+
+    <div class="hero compact-hero">
+      <div>
+        <div class="eyebrow">PRICE NOTIFICATIONS</div>
+        <h1>Deine <span>Preisalarme.</span></h1>
+        <p>Behalte deine Wunschpreise im Blick.</p>
+      </div>
+      <div class="hero-decoration">↘</div>
+    </div>
+
+    <div class="overview alert-overview">
+      <div class="overview-item">
+        <span>GESAMTE ALARME</span>
+        <strong id="alertTotal">0</strong>
+      </div>
+      <div class="overview-item">
+        <span>AKTIVE ALARME</span>
+        <strong id="activeAlerts">0</strong>
+      </div>
+    </div>
+
+    <div class="section-heading">
+      <div>
+        <div class="eyebrow">YOUR WATCHLIST</div>
+        <h2>Verwaltete Preisalarme</h2>
+      </div>
+    </div>
+
+    <div id="alertList" class="alert-list"></div>
+
+    <div class="empty-state" id="emptyAlerts">
+      <div>♧</div>
+      <h3>Noch keine Preisalarme</h3>
+      <p>Öffne ein Modul und lege deinen persönlichen Wunschpreis fest.</p>
+      <button class="secondary-button" id="goModulesButton">Module ansehen</button>
+    </div>
+
+  </section>
+
+  <footer class="footer">
+    <div>DCS PRICE TRACKER</div>
+    <div>UNOFFICIAL COMMUNITY PROJECT · NOT AFFILIATED WITH EAGLE DYNAMICS</div>
+  </footer>
+
+</main>
+
+<!-- ADD MODULE MODAL -->
+<div class="modal-backdrop" id="addModal">
+  <div class="modal">
+    <button class="modal-close" id="closeModal">×</button>
+    <div class="eyebrow">YOUR COLLECTION</div>
+    <h2>Modul hinzufügen</h2>
+    <form id="addModuleForm">
+      <label for="newModuleName">Modulname</label>
+      <input id="newModuleName" type="text" placeholder="z. B. MiG-29A" required>
+
+      <label for="newModuleCategory">Kategorie</label>
+      <select id="newModuleCategory">
+        <option value="Aircraft">Flugzeug</option>
+        <option value="Helicopter">Hubschrauber</option>
+        <option value="Asset">Erweiterung</option>
+        <option value="Campaign">Kampagne</option>
+      </select>
+
+      <label for="newModulePrice">Preis (USD)</label>
+      <input id="newModulePrice" type="number" min="0.01" step="0.01" placeholder="79.99" required>
+
+      <button type="submit" class="primary-button full-button">Modul hinzufügen</button>
+    </form>
+  </div>
 </div>
 
 <script src="app.js"></script>
