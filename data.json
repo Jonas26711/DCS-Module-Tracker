@@ -3,7 +3,7 @@
     "id": "fa18c",
     "name": "DCS: F/A-18C Hornet",
     "category": "Flugzeuge",
-    "image": "https://steamstatic.com411950/header.jpg",
+    "image": "https://shared.akamai.https://steamstatic.com411950/header.jpg",
     "fallbackImage": "https://www.digitalcombatsimulator.com/upload/iblock/eec/9nhot2b45e25zawv3f6iyymz119o0o2n/dcs_fa18c.jpg",
     "steamPrice": 69.99,
     "edPrice": 73.59,
@@ -14,6 +14,8 @@
     "steamUrl": "https://store.steampowered.com/app/411950/",
     "edUrl": "https://www.digitalcombatsimulator.com/en/shop/modules/hornet/",
     "discountPercent": 0,
+    "allTimeLow": 69.99,
+    "avgPrice": 69.99,
     "lastUpdated": "14.12.2026",
     "history": [
       {
@@ -32,7 +34,7 @@
     "id": "f16c",
     "name": "DCS: F-16C Viper",
     "category": "Flugzeuge",
-    "image": "https://steamstatic.com1090850/header.jpg",
+    "image": "https://shared.akamai.https://steamstatic.com1090850/header.jpg",
     "fallbackImage": "https://www.digitalcombatsimulator.com/upload/iblock/c48/sz1glqtol4esdq7gv6lexuplt5rr3gk2/dcs_f16c.png",
     "steamPrice": 69.99,
     "edPrice": 73.59,
@@ -43,6 +45,8 @@
     "steamUrl": "https://store.steampowered.com/app/1090850/",
     "edUrl": "https://www.digitalcombatsimulator.com/en/shop/modules/viper/",
     "discountPercent": 0,
+    "allTimeLow": 69.99,
+    "avgPrice": 69.99,
     "lastUpdated": "14.12.2026",
     "history": [
       {
@@ -61,7 +65,7 @@
     "id": "f14",
     "name": "DCS: F-14 Tomcat",
     "category": "Flugzeuge",
-    "image": "https://steamstatic.com4907940/header.jpg",
+    "image": "https://shared.akamai.https://steamstatic.com4907940/header.jpg",
     "fallbackImage": "https://www.digitalcombatsimulator.com/upload/iblock/56e/2a6ff786o1tg7aoq20efuxqu297kecmm/dcs_f14.jpg",
     "steamPrice": 48.99,
     "edPrice": 73.59,
@@ -72,6 +76,8 @@
     "steamUrl": "https://store.steampowered.com/app/4907940/",
     "edUrl": "https://www.digitalcombatsimulator.com/en/shop/modules/tomcat/",
     "discountPercent": 0,
+    "allTimeLow": 48.99,
+    "avgPrice": 48.99,
     "lastUpdated": "14.12.2026",
     "history": [
       {
@@ -90,7 +96,7 @@
     "id": "f4e",
     "name": "DCS: F-4E Phantom II",
     "category": "Flugzeuge",
-    "image": "https://steamstatic.com2518950/header.jpg",
+    "image": "https://shared.akamai.https://steamstatic.com2518950/header.jpg",
     "fallbackImage": "https://www.digitalcombatsimulator.com/upload/iblock/dd5/skkdbz9xplmp5as23j535wqwe5nig5wv/dcs-world-f-4e-phantom-ii.jpg",
     "steamPrice": 69.99,
     "edPrice": 73.59,
@@ -101,6 +107,8 @@
     "steamUrl": "https://store.steampowered.com/app/2518950/",
     "edUrl": "https://www.digitalcombatsimulator.com/en/shop/modules/phantom/",
     "discountPercent": 0,
+    "allTimeLow": 69.99,
+    "avgPrice": 69.99,
     "lastUpdated": "14.12.2026",
     "history": [
       {
@@ -119,7 +127,7 @@
     "id": "a10c2",
     "name": "DCS: A-10C II Tank Killer",
     "category": "Flugzeuge",
-    "image": "https://steamstatic.com1417260/header.jpg",
+    "image": "https://shared.akamai.https://steamstatic.com1417260/header.jpg",
     "fallbackImage": "https://www.digitalcombatsimulator.com/upload/iblock/6be/tvd2s3axmcl52g7ls50mbrsjrwtshnbs/dcs_a10cii.jpg",
     "steamPrice": 69.99,
     "edPrice": 73.59,
@@ -130,6 +138,8 @@
     "steamUrl": "https://store.steampowered.com/app/1417260/",
     "edUrl": "https://www.digitalcombatsimulator.com/en/shop/modules/tank_killer/",
     "discountPercent": 0,
+    "allTimeLow": 69.99,
+    "avgPrice": 69.99,
     "lastUpdated": "14.12.2026",
     "history": [
       {
@@ -159,6 +169,8 @@
     "steamUrl": "https://store.steampowered.com/search/?term=DCS%3A%20F-15E%20Strike%20Eagle",
     "edUrl": "https://www.digitalcombatsimulator.com/en/shop/modules/f-15e/",
     "discountPercent": 0,
+    "allTimeLow": 73.59,
+    "avgPrice": 73.59,
     "lastUpdated": "14.12.2026",
     "history": [
       {
@@ -177,7 +189,7 @@
     "id": "jf17",
     "name": "DCS: JF-17 Thunder",
     "category": "Flugzeuge",
-    "image": "https://steamstatic.com1199120/header.jpg",
+    "image": "https://shared.akamai.https://steamstatic.com1199120/header.jpg",
     "fallbackImage": "",
     "steamPrice": 69.99,
     "edPrice": 73.59,
@@ -188,6 +200,8 @@
     "steamUrl": "https://store.steampowered.com/app/1199120/",
     "edUrl": "https://www.digitalcombatsimulator.com/en/shop/modules/jf-17/",
     "discountPercent": 0,
+    "allTimeLow": 69.99,
+    "avgPrice": 69.99,
     "lastUpdated": "14.12.2026",
     "history": [
       {
@@ -217,6 +231,8 @@
     "steamUrl": "https://store.steampowered.com/search/?term=DCS%3A%20M-2000C",
     "edUrl": "https://www.digitalcombatsimulator.com/en/shop/modules/m2000c/",
     "discountPercent": 0,
+    "allTimeLow": 55.19,
+    "avgPrice": 55.19,
     "lastUpdated": "14.12.2026",
     "history": [
       {
@@ -246,6 +262,8 @@
     "steamUrl": "https://store.steampowered.com/search/?term=DCS%3A%20AV-8B%20Night%20Attack%20V/STOL",
     "edUrl": "https://www.digitalcombatsimulator.com/en/shop/modules/av8bna/",
     "discountPercent": 0,
+    "allTimeLow": 64.39,
+    "avgPrice": 64.39,
     "lastUpdated": "14.12.2026",
     "history": [
       {
@@ -264,7 +282,7 @@
     "id": "ajs37",
     "name": "DCS: AJS-37 Viggen",
     "category": "Flugzeuge",
-    "image": "https://steamstatic.com411930/header.jpg",
+    "image": "https://shared.akamai.https://steamstatic.com411930/header.jpg",
     "fallbackImage": "https://www.digitalcombatsimulator.com/upload/iblock/0a5/ygxugtd8gssik50slo1mzrefnbji93gv/dcs_ajs37.jpg",
     "steamPrice": 51.99,
     "edPrice": 55.19,
@@ -275,6 +293,8 @@
     "steamUrl": "https://store.steampowered.com/app/411930/",
     "edUrl": "https://www.digitalcombatsimulator.com/en/shop/modules/viggen/",
     "discountPercent": 0,
+    "allTimeLow": 51.99,
+    "avgPrice": 51.99,
     "lastUpdated": "14.12.2026",
     "history": [
       {
@@ -293,7 +313,7 @@
     "id": "mig21",
     "name": "DCS: MiG-21bis",
     "category": "Flugzeuge",
-    "image": "https://steamstatic.com316964/header.jpg",
+    "image": "https://shared.akamai.https://steamstatic.com316964/header.jpg",
     "fallbackImage": "https://www.digitalcombatsimulator.com/upload/iblock/da2/79fzwiwntzoj4hk31budw1y42nia08z2/dcs_mig21bis.jpg",
     "steamPrice": 42.99,
     "edPrice": 45.99,
@@ -304,6 +324,8 @@
     "steamUrl": "https://store.steampowered.com/app/316964/",
     "edUrl": "https://www.digitalcombatsimulator.com/en/shop/modules/mig21bis/",
     "discountPercent": 0,
+    "allTimeLow": 42.99,
+    "avgPrice": 42.99,
     "lastUpdated": "14.12.2026",
     "history": [
       {
@@ -322,7 +344,7 @@
     "id": "f5e",
     "name": "DCS: F-5E Tiger II",
     "category": "Flugzeuge",
-    "image": "https://steamstatic.com3352080/header.jpg",
+    "image": "https://shared.akamai.https://steamstatic.com3352080/header.jpg",
     "fallbackImage": "",
     "steamPrice": 51.99,
     "edPrice": 55.19,
@@ -333,6 +355,8 @@
     "steamUrl": "https://store.steampowered.com/app/3352080/",
     "edUrl": "https://www.digitalcombatsimulator.com/en/shop/modules/f-5e/",
     "discountPercent": 0,
+    "allTimeLow": 51.99,
+    "avgPrice": 51.99,
     "lastUpdated": "14.12.2026",
     "history": [
       {
@@ -351,7 +375,7 @@
     "id": "f86f",
     "name": "DCS: F-86F Sabre",
     "category": "Flugzeuge",
-    "image": "https://steamstatic.com2893800/header.jpg",
+    "image": "https://shared.akamai.https://steamstatic.com2893800/header.jpg",
     "fallbackImage": "https://www.digitalcombatsimulator.com/upload/iblock/869/munc6oa2qmis8sygjz477l5xb417huel/dcs_f86f.jpg",
     "steamPrice": 12.99,
     "edPrice": 45.99,
@@ -362,6 +386,8 @@
     "steamUrl": "https://store.steampowered.com/app/2893800/",
     "edUrl": "https://www.digitalcombatsimulator.com/en/shop/modules/sabre/",
     "discountPercent": 0,
+    "allTimeLow": 12.99,
+    "avgPrice": 12.99,
     "lastUpdated": "14.12.2026",
     "history": [
       {
@@ -380,7 +406,7 @@
     "id": "mig15",
     "name": "DCS: MiG-15bis",
     "category": "Flugzeuge",
-    "image": "https://steamstatic.com316967/header.jpg",
+    "image": "https://shared.akamai.https://steamstatic.com316967/header.jpg",
     "fallbackImage": "https://www.digitalcombatsimulator.com/upload/iblock/5c1/w44n212tfiizbel6wm3wxq8c5vp94mou/dcs_mig15.jpg",
     "steamPrice": 42.99,
     "edPrice": 45.99,
@@ -391,6 +417,8 @@
     "steamUrl": "https://store.steampowered.com/app/316967/",
     "edUrl": "https://www.digitalcombatsimulator.com/en/shop/modules/mig15bis/",
     "discountPercent": 0,
+    "allTimeLow": 42.99,
+    "avgPrice": 42.99,
     "lastUpdated": "14.12.2026",
     "history": [
       {
@@ -420,6 +448,8 @@
     "steamUrl": "https://store.steampowered.com/search/?term=DCS%3A%20MiG-19P%20Farmer",
     "edUrl": "https://www.digitalcombatsimulator.com/en/shop/modules/mig19p/",
     "discountPercent": 0,
+    "allTimeLow": 45.99,
+    "avgPrice": 45.99,
     "lastUpdated": "14.12.2026",
     "history": [
       {
@@ -438,7 +468,7 @@
     "id": "miragef1",
     "name": "DCS: Mirage F1",
     "category": "Flugzeuge",
-    "image": "https://steamstatic.com2071330/header.jpg",
+    "image": "https://shared.akamai.https://steamstatic.com2071330/header.jpg",
     "fallbackImage": "",
     "steamPrice": 54.99,
     "edPrice": 73.59,
@@ -449,6 +479,8 @@
     "steamUrl": "https://store.steampowered.com/app/2071330/",
     "edUrl": "https://www.digitalcombatsimulator.com/en/shop/modules/mirage-f1/",
     "discountPercent": 0,
+    "allTimeLow": 54.99,
+    "avgPrice": 54.99,
     "lastUpdated": "14.12.2026",
     "history": [
       {
@@ -467,7 +499,7 @@
     "id": "mb339",
     "name": "DCS: MB-339A/PAN",
     "category": "Flugzeuge",
-    "image": "https://steamstatic.com2147490/header.jpg",
+    "image": "https://shared.akamai.https://steamstatic.com2147490/header.jpg",
     "fallbackImage": "https://www.digitalcombatsimulator.com/upload/iblock/260/mh5hjwmsg70yy061kk9kgkasv3td38rl/dcs_mb339.jpg",
     "steamPrice": 51.99,
     "edPrice": 55.19,
@@ -478,6 +510,8 @@
     "steamUrl": "https://store.steampowered.com/app/2147490/",
     "edUrl": "https://www.digitalcombatsimulator.com/en/shop/modules/mb-339/",
     "discountPercent": 0,
+    "allTimeLow": 51.99,
+    "avgPrice": 51.99,
     "lastUpdated": "14.12.2026",
     "history": [
       {
@@ -496,7 +530,7 @@
     "id": "l39",
     "name": "DCS: L-39 Albatros",
     "category": "Flugzeuge",
-    "image": "https://steamstatic.com316965/header.jpg",
+    "image": "https://shared.akamai.https://steamstatic.com316965/header.jpg",
     "fallbackImage": "https://www.digitalcombatsimulator.com/upload/iblock/a06/d7ho4xrx15j8046pqtqs5eodf0i1q391/dcs_l39.jpg",
     "steamPrice": 51.99,
     "edPrice": 45.99,
@@ -507,6 +541,8 @@
     "steamUrl": "https://store.steampowered.com/app/316965/",
     "edUrl": "https://www.digitalcombatsimulator.com/en/shop/modules/albatros/",
     "discountPercent": 12,
+    "allTimeLow": 45.99,
+    "avgPrice": 45.99,
     "lastUpdated": "14.12.2026",
     "history": [
       {
@@ -525,7 +561,7 @@
     "id": "p51d",
     "name": "DCS: P-51D Mustang",
     "category": "Flugzeuge",
-    "image": "https://steamstatic.com223770/header.jpg",
+    "image": "https://shared.akamai.https://steamstatic.com223770/header.jpg",
     "fallbackImage": "https://www.digitalcombatsimulator.com/upload/iblock/ba4/j5zapc8x5g2j0qmzckjd837ucg9x7nzz/dcs_p51d.png",
     "steamPrice": 42.99,
     "edPrice": 27.59,
@@ -536,6 +572,8 @@
     "steamUrl": "https://store.steampowered.com/app/223770/",
     "edUrl": "https://www.digitalcombatsimulator.com/en/shop/modules/dcs_p51d_mustang/",
     "discountPercent": 36,
+    "allTimeLow": 27.59,
+    "avgPrice": 27.59,
     "lastUpdated": "14.12.2026",
     "history": [
       {
@@ -554,7 +592,7 @@
     "id": "spitfire",
     "name": "DCS: Spitfire LF Mk. IX",
     "category": "Flugzeuge",
-    "image": "https://steamstatic.com411920/header.jpg",
+    "image": "https://shared.akamai.https://steamstatic.com411920/header.jpg",
     "fallbackImage": "https://www.digitalcombatsimulator.com/upload/iblock/825/gzks960vsg436aqnor87rif6w1gd19qu/dcs_spitfiremk.ix.jpg",
     "steamPrice": 42.99,
     "edPrice": 45.99,
@@ -565,6 +603,8 @@
     "steamUrl": "https://store.steampowered.com/app/411920/",
     "edUrl": "https://www.digitalcombatsimulator.com/en/shop/modules/spitfire/",
     "discountPercent": 0,
+    "allTimeLow": 42.99,
+    "avgPrice": 42.99,
     "lastUpdated": "14.12.2026",
     "history": [
       {
@@ -583,7 +623,7 @@
     "id": "bf109",
     "name": "DCS: Bf 109 K-4 Kurfürst",
     "category": "Flugzeuge",
-    "image": "https://steamstatic.com316960/header.jpg",
+    "image": "https://shared.akamai.https://steamstatic.com316960/header.jpg",
     "fallbackImage": "https://www.digitalcombatsimulator.com/upload/iblock/e41/uilitpift1u6yjbovozuxa3q2gb7j7to/dcs_bf109.jpg",
     "steamPrice": 42.99,
     "edPrice": 45.99,
@@ -594,6 +634,8 @@
     "steamUrl": "https://store.steampowered.com/app/316960/",
     "edUrl": "https://www.digitalcombatsimulator.com/en/shop/modules/kurfurst/",
     "discountPercent": 0,
+    "allTimeLow": 42.99,
+    "avgPrice": 42.99,
     "lastUpdated": "14.12.2026",
     "history": [
       {
@@ -612,7 +654,7 @@
     "id": "fw190d9",
     "name": "DCS: Fw 190 D-9 Dora",
     "category": "Flugzeuge",
-    "image": "https://steamstatic.com250990/header.jpg",
+    "image": "https://shared.akamai.https://steamstatic.com250990/header.jpg",
     "fallbackImage": "https://www.digitalcombatsimulator.com/upload/iblock/0c8/23vguoo1mntq73aj2sot8czwsyys4bav/dcs_fw190.jpg",
     "steamPrice": 42.99,
     "edPrice": 45.99,
@@ -623,6 +665,8 @@
     "steamUrl": "https://store.steampowered.com/app/250990/",
     "edUrl": "https://www.digitalcombatsimulator.com/en/shop/modules/dora/",
     "discountPercent": 0,
+    "allTimeLow": 42.99,
+    "avgPrice": 42.99,
     "lastUpdated": "14.12.2026",
     "history": [
       {
@@ -641,7 +685,7 @@
     "id": "mosquito",
     "name": "DCS: Mosquito FB VI",
     "category": "Flugzeuge",
-    "image": "https://steamstatic.com1724230/header.jpg",
+    "image": "https://shared.akamai.https://steamstatic.com1724230/header.jpg",
     "fallbackImage": "https://www.digitalcombatsimulator.com/upload/iblock/e45/kd801gglnghmmyd9uoj3nrn7b3gv0c7i/dcs_mosquitofbvi.jpg",
     "steamPrice": 42.99,
     "edPrice": 55.19,
@@ -652,6 +696,8 @@
     "steamUrl": "https://store.steampowered.com/app/1724230/",
     "edUrl": "https://www.digitalcombatsimulator.com/en/shop/modules/mosquito/",
     "discountPercent": 0,
+    "allTimeLow": 42.99,
+    "avgPrice": 42.99,
     "lastUpdated": "14.12.2026",
     "history": [
       {
@@ -670,7 +716,7 @@
     "id": "p47d",
     "name": "DCS: P-47D Thunderbolt",
     "category": "Flugzeuge",
-    "image": "https://steamstatic.com1120304/header.jpg",
+    "image": "https://shared.akamai.https://steamstatic.com1120304/header.jpg",
     "fallbackImage": "https://www.digitalcombatsimulator.com/upload/iblock/866/2c8zlky1nzxmsnukkrw5jf7ppmpq7zf0/dcs_p47d.jpg",
     "steamPrice": 42.99,
     "edPrice": 45.99,
@@ -681,6 +727,8 @@
     "steamUrl": "https://store.steampowered.com/app/1120304/",
     "edUrl": "https://www.digitalcombatsimulator.com/en/shop/modules/thunderbolt/",
     "discountPercent": 0,
+    "allTimeLow": 42.99,
+    "avgPrice": 42.99,
     "lastUpdated": "14.12.2026",
     "history": [
       {
@@ -699,7 +747,7 @@
     "id": "ah64d",
     "name": "DCS: AH-64D Apache",
     "category": "Helikopter",
-    "image": "https://steamstatic.com1770580/header.jpg",
+    "image": "https://shared.akamai.https://steamstatic.com1770580/header.jpg",
     "fallbackImage": "https://www.digitalcombatsimulator.com/upload/iblock/0b3/hx1c0sbvclhebodhxxwh7gnh0koo3bq2/dcs_ah64.jpg",
     "steamPrice": 54.99,
     "edPrice": 55.19,
@@ -710,6 +758,8 @@
     "steamUrl": "https://store.steampowered.com/app/1770580/",
     "edUrl": "https://www.digitalcombatsimulator.com/en/shop/modules/ah-64d/",
     "discountPercent": 0,
+    "allTimeLow": 54.99,
+    "avgPrice": 54.99,
     "lastUpdated": "14.12.2026",
     "history": [
       {
@@ -728,7 +778,7 @@
     "id": "mi24p",
     "name": "DCS: Mi-24P Hind",
     "category": "Helikopter",
-    "image": "https://steamstatic.com1593360/header.jpg",
+    "image": "https://shared.akamai.https://steamstatic.com1593360/header.jpg",
     "fallbackImage": "https://www.digitalcombatsimulator.com/upload/iblock/17b/veg8wn67rky1dg2hbpuday5slt9xkrs5/dcs_mi24p.jpg",
     "steamPrice": 51.99,
     "edPrice": 64.39,
@@ -739,6 +789,8 @@
     "steamUrl": "https://store.steampowered.com/app/1593360/",
     "edUrl": "https://www.digitalcombatsimulator.com/en/shop/modules/hind/",
     "discountPercent": 0,
+    "allTimeLow": 51.99,
+    "avgPrice": 51.99,
     "lastUpdated": "14.12.2026",
     "history": [
       {
@@ -757,7 +809,7 @@
     "id": "ka50_3",
     "name": "DCS: Black Shark 3 (Ka-50)",
     "category": "Helikopter",
-    "image": "https://steamstatic.com2214600/header.jpg",
+    "image": "https://shared.akamai.https://steamstatic.com2214600/header.jpg",
     "fallbackImage": "https://www.digitalcombatsimulator.com/upload/iblock/6e3/zlujbkkfcowqu4klh1ncvijc0v6pws29/dcs_bs3.png",
     "steamPrice": 59.99,
     "edPrice": 64.39,
@@ -768,6 +820,8 @@
     "steamUrl": "https://store.steampowered.com/app/2214600/",
     "edUrl": "https://www.digitalcombatsimulator.com/en/shop/modules/black_shark_3/",
     "discountPercent": 0,
+    "allTimeLow": 59.99,
+    "avgPrice": 59.99,
     "lastUpdated": "14.12.2026",
     "history": [
       {
@@ -786,7 +840,7 @@
     "id": "uh1h",
     "name": "DCS: UH-1H Huey",
     "category": "Helikopter",
-    "image": "https://steamstatic.com240500/header.jpg",
+    "image": "https://shared.akamai.https://steamstatic.com240500/header.jpg",
     "fallbackImage": "https://www.digitalcombatsimulator.com/upload/iblock/e7f/h5j2i44qtz320up01rm4nxyntnej6od2/dcs_uh1h.jpg",
     "steamPrice": 42.99,
     "edPrice": 45.99,
@@ -797,6 +851,8 @@
     "steamUrl": "https://store.steampowered.com/app/240500/",
     "edUrl": "https://www.digitalcombatsimulator.com/en/shop/modules/dcs_uh1h_huey/",
     "discountPercent": 0,
+    "allTimeLow": 42.99,
+    "avgPrice": 42.99,
     "lastUpdated": "14.12.2026",
     "history": [
       {
@@ -815,7 +871,7 @@
     "id": "mi8",
     "name": "DCS: Mi-8MTV2 Magnificent Eight",
     "category": "Helikopter",
-    "image": "https://steamstatic.com1690513/header.jpg",
+    "image": "https://shared.akamai.https://steamstatic.com1690513/header.jpg",
     "fallbackImage": "https://www.digitalcombatsimulator.com/upload/iblock/804/qs5wdnq82lhlzlit19aeumwrlb53yb6y/dcs_mi8.jpg",
     "steamPrice": 4.99,
     "edPrice": 45.99,
@@ -826,6 +882,8 @@
     "steamUrl": "https://store.steampowered.com/app/1690513/",
     "edUrl": "https://www.digitalcombatsimulator.com/en/shop/modules/dcs_mi8mtv2_magnificent_eight/",
     "discountPercent": 0,
+    "allTimeLow": 4.99,
+    "avgPrice": 4.99,
     "lastUpdated": "14.12.2026",
     "history": [
       {
@@ -844,7 +902,7 @@
     "id": "sa342",
     "name": "DCS: SA342 Gazelle",
     "category": "Helikopter",
-    "image": "https://steamstatic.com411910/header.jpg",
+    "image": "https://shared.akamai.https://steamstatic.com411910/header.jpg",
     "fallbackImage": "https://www.digitalcombatsimulator.com/upload/iblock/700/usevc0jtue4cnw03qiruaw6v2cn1gret/dcs_sa342m.jpg",
     "steamPrice": 42.99,
     "edPrice": 45.99,
@@ -855,6 +913,8 @@
     "steamUrl": "https://store.steampowered.com/app/411910/",
     "edUrl": "https://www.digitalcombatsimulator.com/en/shop/modules/gazelle/",
     "discountPercent": 0,
+    "allTimeLow": 42.99,
+    "avgPrice": 42.99,
     "lastUpdated": "14.12.2026",
     "history": [
       {
@@ -873,7 +933,7 @@
     "id": "oh58d",
     "name": "DCS: OH-58D Kiowa Warrior",
     "category": "Helikopter",
-    "image": "https://steamstatic.com2948500/header.jpg",
+    "image": "https://shared.akamai.https://steamstatic.com2948500/header.jpg",
     "fallbackImage": "https://www.digitalcombatsimulator.com/upload/iblock/373/r5eqr2njvy1hkn0bvxvai00cf8gh3c0c/dcs-world-oh-58d-kiowa-warrior.jpg",
     "steamPrice": 59.99,
     "edPrice": 64.39,
@@ -884,6 +944,8 @@
     "steamUrl": "https://store.steampowered.com/app/2948500/",
     "edUrl": "https://www.digitalcombatsimulator.com/en/shop/modules/kiowa/",
     "discountPercent": 0,
+    "allTimeLow": 59.99,
+    "avgPrice": 59.99,
     "lastUpdated": "14.12.2026",
     "history": [
       {
@@ -902,7 +964,7 @@
     "id": "ch47f",
     "name": "DCS: CH-47F Chinook",
     "category": "Helikopter",
-    "image": "https://steamstatic.com2943690/header.jpg",
+    "image": "https://shared.akamai.https://steamstatic.com2943690/header.jpg",
     "fallbackImage": "",
     "steamPrice": 46.99,
     "edPrice": 64.39,
@@ -913,6 +975,8 @@
     "steamUrl": "https://store.steampowered.com/app/2943690/",
     "edUrl": "https://www.digitalcombatsimulator.com/en/shop/modules/chinook/",
     "discountPercent": 0,
+    "allTimeLow": 46.99,
+    "avgPrice": 46.99,
     "lastUpdated": "14.12.2026",
     "history": [
       {
@@ -931,7 +995,7 @@
     "id": "syria",
     "name": "DCS: Syria Map",
     "category": "Karten",
-    "image": "https://steamstatic.com1120300/header.jpg",
+    "image": "https://shared.akamai.https://steamstatic.com1120300/header.jpg",
     "fallbackImage": "https://www.digitalcombatsimulator.com/upload/iblock/73a/eive9njn7yh51939yef8r9wl5u1xy2q8/dcs_syria.jpg",
     "steamPrice": 51.99,
     "edPrice": 55.19,
@@ -942,6 +1006,8 @@
     "steamUrl": "https://store.steampowered.com/app/1120300/",
     "edUrl": "https://www.digitalcombatsimulator.com/en/shop/terrains/syria_terrain/",
     "discountPercent": 0,
+    "allTimeLow": 51.99,
+    "avgPrice": 51.99,
     "lastUpdated": "14.12.2026",
     "history": [
       {
@@ -960,7 +1026,7 @@
     "id": "persiangulf",
     "name": "DCS: Persian Gulf Map",
     "category": "Karten",
-    "image": "https://steamstatic.com411890/header.jpg",
+    "image": "https://shared.akamai.https://steamstatic.com411890/header.jpg",
     "fallbackImage": "https://www.digitalcombatsimulator.com/upload/iblock/b7a/bk8l1vzmm9yt4s4l2l9w0s4jddbhxsoa/dcs_persian_gulf.jpg",
     "steamPrice": 42.99,
     "edPrice": 45.99,
@@ -971,6 +1037,8 @@
     "steamUrl": "https://store.steampowered.com/app/411890/",
     "edUrl": "https://www.digitalcombatsimulator.com/en/shop/terrains/persiangulf_terrain/",
     "discountPercent": 0,
+    "allTimeLow": 42.99,
+    "avgPrice": 42.99,
     "lastUpdated": "14.12.2026",
     "history": [
       {
@@ -989,7 +1057,7 @@
     "id": "nevada",
     "name": "DCS: NEVADA Test and Training Range",
     "category": "Karten",
-    "image": "https://steamstatic.com411891/header.jpg",
+    "image": "https://shared.akamai.https://steamstatic.com411891/header.jpg",
     "fallbackImage": "https://www.digitalcombatsimulator.com/upload/iblock/027/a7j3l2c43xvxmcuk1cqk2c8elvqwiqlx/dcs_nevada.jpg",
     "steamPrice": 42.99,
     "edPrice": 45.99,
@@ -1000,6 +1068,8 @@
     "steamUrl": "https://store.steampowered.com/app/411891/",
     "edUrl": "https://www.digitalcombatsimulator.com/en/shop/terrains/nttr_terrain/",
     "discountPercent": 0,
+    "allTimeLow": 42.99,
+    "avgPrice": 42.99,
     "lastUpdated": "14.12.2026",
     "history": [
       {
@@ -1018,7 +1088,7 @@
     "id": "channel",
     "name": "DCS: The Channel Map",
     "category": "Karten",
-    "image": "https://steamstatic.com1120301/header.jpg",
+    "image": "https://shared.akamai.https://steamstatic.com1120301/header.jpg",
     "fallbackImage": "https://www.digitalcombatsimulator.com/upload/iblock/18b/qlt763eoc2kcjwa5o00nrr73hvjhqsze/dcs_thechannel.jpg",
     "steamPrice": 33.99,
     "edPrice": 45.99,
@@ -1029,6 +1099,8 @@
     "steamUrl": "https://store.steampowered.com/app/1120301/",
     "edUrl": "https://www.digitalcombatsimulator.com/en/shop/terrains/the_channel_terrain/",
     "discountPercent": 0,
+    "allTimeLow": 33.99,
+    "avgPrice": 33.99,
     "lastUpdated": "14.12.2026",
     "history": [
       {
@@ -1047,7 +1119,7 @@
     "id": "normandy2",
     "name": "DCS: Normandy 2.0 Map",
     "category": "Karten",
-    "image": "https://steamstatic.com2399880/header.jpg",
+    "image": "https://shared.akamai.https://steamstatic.com2399880/header.jpg",
     "fallbackImage": "",
     "steamPrice": 51.99,
     "edPrice": 55.19,
@@ -1058,6 +1130,8 @@
     "steamUrl": "https://store.steampowered.com/app/2399880/",
     "edUrl": "https://www.digitalcombatsimulator.com/en/shop/terrains/normandy_2_terrain/",
     "discountPercent": 0,
+    "allTimeLow": 51.99,
+    "avgPrice": 51.99,
     "lastUpdated": "14.12.2026",
     "history": [
       {
@@ -1076,7 +1150,7 @@
     "id": "southatlantic",
     "name": "DCS: South Atlantic Map",
     "category": "Karten",
-    "image": "https://steamstatic.com2017210/header.jpg",
+    "image": "https://shared.akamai.https://steamstatic.com2017210/header.jpg",
     "fallbackImage": "https://www.digitalcombatsimulator.com/upload/iblock/3ad/eilcph9yx4ssqr60wo55pghqnailwv98/dcs-world-south-atlantic-terrain.jpg",
     "steamPrice": 46.99,
     "edPrice": 64.39,
@@ -1087,6 +1161,8 @@
     "steamUrl": "https://store.steampowered.com/app/2017210/",
     "edUrl": "https://www.digitalcombatsimulator.com/en/shop/terrains/south_atlantic_terrain/",
     "discountPercent": 0,
+    "allTimeLow": 46.99,
+    "avgPrice": 46.99,
     "lastUpdated": "14.12.2026",
     "history": [
       {
@@ -1105,7 +1181,7 @@
     "id": "sinai",
     "name": "DCS: Sinai Map",
     "category": "Karten",
-    "image": "https://steamstatic.com2320360/header.jpg",
+    "image": "https://shared.akamai.https://steamstatic.com2320360/header.jpg",
     "fallbackImage": "https://www.digitalcombatsimulator.com/upload/iblock/81c/m2imc2i7mqxv8fsosoat3agpz6erkq7r/dcs_sinai.jpg",
     "steamPrice": 42.99,
     "edPrice": 45.99,
@@ -1116,6 +1192,8 @@
     "steamUrl": "https://store.steampowered.com/app/2320360/",
     "edUrl": "https://www.digitalcombatsimulator.com/en/shop/terrains/sinai_terrain/",
     "discountPercent": 0,
+    "allTimeLow": 42.99,
+    "avgPrice": 42.99,
     "lastUpdated": "14.12.2026",
     "history": [
       {
@@ -1134,7 +1212,7 @@
     "id": "kola",
     "name": "DCS: Kola Map",
     "category": "Karten",
-    "image": "https://steamstatic.com2778890/header.jpg",
+    "image": "https://shared.akamai.https://steamstatic.com2778890/header.jpg",
     "fallbackImage": "https://www.digitalcombatsimulator.com/upload/iblock/58f/nr5r72beq09b899xgq84u52g9t2zab4u/dcs-world-kola-terrain.jpg",
     "steamPrice": 59.99,
     "edPrice": 64.39,
@@ -1145,6 +1223,8 @@
     "steamUrl": "https://store.steampowered.com/app/2778890/",
     "edUrl": "https://www.digitalcombatsimulator.com/en/shop/terrains/kola_terrain/",
     "discountPercent": 0,
+    "allTimeLow": 59.99,
+    "avgPrice": 59.99,
     "lastUpdated": "14.12.2026",
     "history": [
       {
@@ -1163,7 +1243,7 @@
     "id": "afghanistan",
     "name": "DCS: Afghanistan Map",
     "category": "Karten",
-    "image": "https://steamstatic.com2913270/header.jpg",
+    "image": "https://shared.akamai.https://steamstatic.com2913270/header.jpg",
     "fallbackImage": "https://www.digitalcombatsimulator.com/upload/iblock/616/y3won9j1ez3k7697p93fi6givdldqb7h/dcs-world-afghanistan-terrain.jpg",
     "steamPrice": 25.99,
     "edPrice": 64.39,
@@ -1174,6 +1254,8 @@
     "steamUrl": "https://store.steampowered.com/app/2913270/",
     "edUrl": "https://www.digitalcombatsimulator.com/en/shop/terrains/afghanistan_terrain/",
     "discountPercent": 0,
+    "allTimeLow": 25.99,
+    "avgPrice": 25.99,
     "lastUpdated": "14.12.2026",
     "history": [
       {
@@ -1192,7 +1274,7 @@
     "id": "iraq",
     "name": "DCS: Iraq Map",
     "category": "Karten",
-    "image": "https://steamstatic.com3248970/header.jpg",
+    "image": "https://shared.akamai.https://steamstatic.com3248970/header.jpg",
     "fallbackImage": "https://www.digitalcombatsimulator.com/upload/iblock/e6f/k7hyx955w03wy09jlsw2rthah6euibhz/dcs-world-iraq-terrain.jpg",
     "steamPrice": 33.99,
     "edPrice": 64.39,
@@ -1203,6 +1285,8 @@
     "steamUrl": "https://store.steampowered.com/app/3248970/",
     "edUrl": "https://www.digitalcombatsimulator.com/en/shop/terrains/iraq_terrain/",
     "discountPercent": 0,
+    "allTimeLow": 33.99,
+    "avgPrice": 33.99,
     "lastUpdated": "14.12.2026",
     "history": [
       {
