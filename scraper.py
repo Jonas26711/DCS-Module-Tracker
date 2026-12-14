@@ -6,6 +6,8 @@ import requests
 from bs4 import BeautifulSoup
 
 DATA_FILE = "data.json"
+STEAM_DOMAIN = "https://steampowered.com"
+ED_DOMAIN = "https://digitalcombatsimulator.com"
 
 MODULES = [
     {
@@ -13,7 +15,7 @@ MODULES = [
         "name": "DCS: F/A-18C Hornet",
         "category": "Flugzeuge",
         "steam_id": "411950",
-        "ed_url": "https://digitalcombatsimulator.com",
+        "ed_path": "/en/shop/modules/hornet/",
         "fallback_ed_eur": 73.99
     },
     {
@@ -21,7 +23,7 @@ MODULES = [
         "name": "DCS: F-16C Viper",
         "category": "Flugzeuge",
         "steam_id": "1090850",
-        "ed_url": "https://digitalcombatsimulator.com",
+        "ed_path": "/en/shop/modules/viper/",
         "fallback_ed_eur": 73.99
     },
     {
@@ -29,7 +31,7 @@ MODULES = [
         "name": "DCS: AH-64D Apache",
         "category": "Helikopter",
         "steam_id": "1770580",
-        "ed_url": "https://digitalcombatsimulator.com",
+        "ed_path": "/en/shop/modules/ah-64d/",
         "fallback_ed_eur": 73.99
     },
     {
@@ -37,7 +39,7 @@ MODULES = [
         "name": "DCS: F-14 Tomcat",
         "category": "Flugzeuge",
         "steam_id": "411893",
-        "ed_url": "https://digitalcombatsimulator.com",
+        "ed_path": "/en/shop/modules/tomcat/",
         "fallback_ed_eur": 73.99
     },
     {
@@ -45,7 +47,7 @@ MODULES = [
         "name": "DCS: F-4E Phantom II",
         "category": "Flugzeuge",
         "steam_id": "2569580",
-        "ed_url": "https://digitalcombatsimulator.com",
+        "ed_path": "/en/shop/modules/phantom/",
         "fallback_ed_eur": 73.99
     },
     {
@@ -53,7 +55,7 @@ MODULES = [
         "name": "DCS: Syria Map",
         "category": "Karten",
         "steam_id": "1120300",
-        "ed_url": "https://digitalcombatsimulator.com",
+        "ed_path": "/en/shop/terrains/syria_terrain/",
         "fallback_ed_eur": 55.49
     },
     {
@@ -61,7 +63,7 @@ MODULES = [
         "name": "DCS: Supercarrier",
         "category": "Erweiterungen",
         "steam_id": "1120301",
-        "ed_url": "https://digitalcombatsimulator.com",
+        "ed_path": "/en/shop/modules/supercarrier/",
         "fallback_ed_eur": 45.99
     },
     {
@@ -69,7 +71,7 @@ MODULES = [
         "name": "DCS: Mi-24P Hind",
         "category": "Helikopter",
         "steam_id": "1514530",
-        "ed_url": "https://digitalcombatsimulator.com",
+        "ed_path": "/en/shop/modules/hind/",
         "fallback_ed_eur": 64.99
     },
     {
@@ -77,7 +79,7 @@ MODULES = [
         "name": "DCS: Persian Gulf Map",
         "category": "Karten",
         "steam_id": "411951",
-        "ed_url": "https://digitalcombatsimulator.com",
+        "ed_path": "/en/shop/terrains/persiangulf_terrain/",
         "fallback_ed_eur": 45.99
     }
 ]
@@ -89,9 +91,10 @@ def load_existing():
     return {}
 
 def fetch_steam_data(app_id):
-    url = f"https://steampowered.com{app_id}&cc=de&l=german"
+    api_url = f"{STEAM_DOMAIN}/api/appdetails?appids={app_id}&cc=de&l=german"
+    shop_url = f"{STEAM_DOMAIN}/app/{app_id}/"
     try:
-        res = requests.get(url, timeout=10).json()
+        res = requests.get(api_url, timeout=10).json()
         if res and res.get(app_id, {}).get("success"):
             data = res[app_id]["data"]
             price_info = data.get("price_overview", {})
@@ -99,7 +102,7 @@ def fetch_steam_data(app_id):
                 "price": price_info.get("final", 0) / 100.0,
                 "original_price": price_info.get("initial", 0) / 100.0,
                 "image": data.get("header_image", ""),
-                "url": f"https://steampowered.com{app_id}/"
+                "url": shop_url
             }
     except Exception as e:
         print(f"Steam Fehler {app_id}: {e}")
@@ -131,13 +134,14 @@ def main():
     output = []
 
     for mod in MODULES:
+        ed_full_url = ED_DOMAIN + mod["ed_path"]
         steam = fetch_steam_data(mod["steam_id"])
-        ed_price = fetch_ed_price(mod["ed_url"], mod["fallback_ed_eur"])
+        ed_price = fetch_ed_price(ed_full_url, mod["fallback_ed_eur"])
 
         steam_price = steam["price"] if steam and steam["price"] > 0 else mod["fallback_ed_eur"]
         original_price = steam["original_price"] if steam and steam["original_price"] > 0 else steam_price
         image_url = steam["image"] if steam else ""
-        steam_url = steam["url"] if steam else f"https://steampowered.com{mod['steam_id']}/"
+        steam_url = steam["url"] if steam else f"{STEAM_DOMAIN}/app/{mod['steam_id']}/"
 
         if steam_price <= ed_price:
             best_price = steam_price
@@ -146,7 +150,7 @@ def main():
         else:
             best_price = ed_price
             best_shop = "Eagle Dynamics"
-            best_url = mod["ed_url"]
+            best_url = ed_full_url
 
         discount_percent = round(((original_price - best_price) / original_price) * 100) if original_price > best_price else 0
 
@@ -174,7 +178,7 @@ def main():
             "bestShop": best_shop,
             "bestUrl": best_url,
             "steamUrl": steam_url,
-            "edUrl": mod["ed_url"],
+            "edUrl": ed_full_url,
             "discountPercent": discount_percent,
             "lastUpdated": today,
             "history": old_history[-15:]
