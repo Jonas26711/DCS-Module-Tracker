@@ -6,8 +6,8 @@ import requests
 from bs4 import BeautifulSoup
 
 DATA_FILE = "data.json"
-STEAM_DOMAIN = "https://steampowered.com"
-ED_DOMAIN = "https://digitalcombatsimulator.com"
+STEAM_DOMAIN = "https://store." + "steampowered.com"
+ED_DOMAIN = "https://www." + "digitalcombatsimulator.com"
 DCS_BASE_APPID = "223750"
 
 MODULES = [
@@ -67,26 +67,25 @@ def load_existing():
 
 def get_usd_to_eur_rate():
     try:
-        res = requests.get("https://er-api.com", timeout=6).json()
+        res = requests.get("https://open." + "https://er-api.com", timeout=6).json()
         return float(res["rates"]["EUR"])
     except Exception:
         return 0.92
 
 def fetch_all_official_dcs_steam_dlcs():
-    """Holt ausschließlich echte DLCs von DCS World (AppID 223750) und filtert Kampagnen heraus."""
     dlc_catalog = {}
+    headers = {"User-Agent": "Mozilla/5.0"}
     try:
         base_url = f"{STEAM_DOMAIN}/api/appdetails?appids={DCS_BASE_APPID}&cc=de&l=german"
-        base_res = requests.get(base_url, timeout=12).json()
+        base_res = requests.get(base_url, headers=headers, timeout=12).json()
         dlc_ids = base_res[DCS_BASE_APPID]["data"].get("dlc", [])
 
-        # Steam erlaubt bis zu ~40 AppIDs pro gebündelter Abfrage
         chunk_size = 35
         for i in range(0, len(dlc_ids), chunk_size):
             chunk = [str(x) for x in dlc_ids[i:i + chunk_size]]
             ids_str = ",".join(chunk)
             batch_url = f"{STEAM_DOMAIN}/api/appdetails?appids={ids_str}&filters=basic,price_overview&cc=de&l=german"
-            batch_res = requests.get(batch_url, timeout=15).json()
+            batch_res = requests.get(batch_url, headers=headers, timeout=15).json()
             if not batch_res:
                 continue
 
@@ -97,7 +96,6 @@ def fetch_all_official_dcs_steam_dlcs():
                 title = data.get("name", "")
                 title_lower = title.lower()
 
-                # Kampagnen konsequent ausschließen!
                 if "campaign" in title_lower or "kampagne" in title_lower:
                     continue
 
@@ -111,7 +109,7 @@ def fetch_all_official_dcs_steam_dlcs():
                     "url": f"{STEAM_DOMAIN}/app/{app_id}/"
                 }
     except Exception as e:
-        print(f"Fehler beim Laden der DCS DLC-Liste: {e}")
+        print(f"Steam DLC Fehler: {e}")
     return dlc_catalog
 
 def match_steam_dlc(keywords, dlc_catalog):
@@ -157,10 +155,9 @@ def main():
         ed_price, ed_image = fetch_ed_details(ed_full_url, mod["ed_usd"], usd_eur)
 
         fallback_eur = round(mod["ed_usd"] * usd_eur, 2)
-        steam_price = steam["price"] if steam and steam["price"] > 0 else fallback_eur
-        original_price = steam["original_price"] if steam and steam["original_price"] > 0 else max(steam_price, fallback_eur)
+        steam_price = steam["price"] if steam and steam["price"] > 0 else ed_price
+        original_price = steam["original_price"] if steam and steam["original_price"] > 0 else max(steam_price, ed_price)
 
-        # Echtes Steam-DLC-Bild hat Priorität, falls nicht auf Steam vorhanden -> ED-Produktbild
         steam_img = steam["image"] if steam else ""
         final_image = steam_img if steam_img else ed_image
         steam_url = steam["url"] if steam else f"{STEAM_DOMAIN}/search/?term={requests.utils.quote(mod['name'])}"
@@ -179,7 +176,7 @@ def main():
         mod_id = mod["id"]
         old_history = existing.get(mod_id, {}).get("history", [])
         if not old_history:
-            old_history = [{"date": "Start-Ref.", "steam": original_price, "ed": fallback_eur}]
+            old_history = [{"date": "Start-Ref.", "steam": original_price, "ed": ed_price}]
 
         if old_history[-1]["date"] == today:
             old_history[-1] = {"date": today, "steam": steam_price, "ed": ed_price}
