@@ -5,17 +5,17 @@
     "category": "Flugzeuge",
     "image": "https://shared.akamai.https://steamstatic.com411950/header.jpg",
     "fallbackImage": "https://www.digitalcombatsimulator.com/upload/iblock/eec/9nhot2b45e25zawv3f6iyymz119o0o2n/dcs_fa18c.jpg",
-    "steamPrice": 69.99,
+    "steamPrice": 34.99,
     "edPrice": 73.59,
     "originalPrice": 69.99,
-    "bestPrice": 69.99,
+    "bestPrice": 34.99,
     "bestShop": "Steam",
     "bestUrl": "https://store.steampowered.com/app/411950/",
     "steamUrl": "https://store.steampowered.com/app/411950/",
     "edUrl": "https://www.digitalcombatsimulator.com/en/shop/modules/hornet/",
-    "discountPercent": 0,
-    "allTimeLow": 69.99,
-    "avgPrice": 69.99,
+    "discountPercent": 50,
+    "allTimeLow": 34.99,
+    "avgPrice": 62.99,
     "lastUpdated": "17.12.2026",
     "history": [
       {
@@ -40,7 +40,7 @@
       },
       {
         "date": "17.12.2026",
-        "steam": 69.99,
+        "steam": 34.99,
         "ed": 73.59
       }
     ]
@@ -51,17 +51,17 @@
     "category": "Flugzeuge",
     "image": "https://shared.akamai.https://steamstatic.com1090850/header.jpg",
     "fallbackImage": "https://www.digitalcombatsimulator.com/upload/iblock/c48/sz1glqtol4esdq7gv6lexuplt5rr3gk2/dcs_f16c.png",
-    "steamPrice": 69.99,
+    "steamPrice": 34.99,
     "edPrice": 73.59,
     "originalPrice": 69.99,
-    "bestPrice": 69.99,
+    "bestPrice": 34.99,
     "bestShop": "Steam",
     "bestUrl": "https://store.steampowered.com/app/1090850/",
     "steamUrl": "https://store.steampowered.com/app/1090850/",
     "edUrl": "https://www.digitalcombatsimulator.com/en/shop/modules/viper/",
-    "discountPercent": 0,
-    "allTimeLow": 69.99,
-    "avgPrice": 69.99,
+    "discountPercent": 50,
+    "allTimeLow": 34.99,
+    "avgPrice": 62.99,
     "lastUpdated": "17.12.2026",
     "history": [
       {
@@ -86,7 +86,7 @@
       },
       {
         "date": "17.12.2026",
-        "steam": 69.99,
+        "steam": 34.99,
         "ed": 73.59
       }
     ]
@@ -143,17 +143,17 @@
     "category": "Flugzeuge",
     "image": "https://shared.akamai.https://steamstatic.com2518950/header.jpg",
     "fallbackImage": "https://www.digitalcombatsimulator.com/upload/iblock/dd5/skkdbz9xplmp5as23j535wqwe5nig5wv/dcs-world-f-4e-phantom-ii.jpg",
-    "steamPrice": 69.99,
+    "steamPrice": 41.99,
     "edPrice": 73.59,
     "originalPrice": 69.99,
-    "bestPrice": 69.99,
+    "bestPrice": 41.99,
     "bestShop": "Steam",
     "bestUrl": "https://store.steampowered.com/app/2518950/",
     "steamUrl": "https://store.steampowered.com/app/2518950/",
     "edUrl": "https://www.digitalcombatsimulator.com/en/shop/modules/phantom/",
-    "discountPercent": 0,
-    "allTimeLow": 69.99,
-    "avgPrice": 69.99,
+    "discountPercent": 40,
+    "allTimeLow": 41.99,
+    "avgPrice": 64.39,
     "lastUpdated": "17.12.2026",
     "history": [
       {
@@ -178,7 +178,7 @@
       },
       {
         "date": "17.12.2026",
-        "steam": 69.99,
+        "steam": 41.99,
         "ed": 73.59
       }
     ]
@@ -189,17 +189,17 @@
     "category": "Flugzeuge",
     "image": "https://shared.akamai.https://steamstatic.com1417260/header.jpg",
     "fallbackImage": "https://www.digitalcombatsimulator.com/upload/iblock/6be/tvd2s3axmcl52g7ls50mbrsjrwtshnbs/dcs_a10cii.jpg",
-    "steamPrice": 69.99,
+    "steamPrice": 34.99,
     "edPrice": 73.59,
     "originalPrice": 69.99,
-    "bestPrice": 69.99,
+    "bestPrice": 34.99,
     "bestShop": "Steam",
     "bestUrl": "https://store.steampowered.com/app/1417260/",
     "steamUrl": "https://store.steampowered.com/app/1417260/",
     "edUrl": "https://www.digitalcombatsimulator.com/en/shop/modules/tank_killer/",
-    "discountPercent": 0,
-    "allTimeLow": 69.99,
-    "avgPrice": 69.99,
+    "discountPercent": 50,
+    "allTimeLow": 34.99,
+    "avgPrice": 62.99,
     "lastUpdated": "17.12.2026",
     "history": [
       {
@@ -224,7 +224,7 @@
       },
       {
         "date": "17.12.2026",
-        "steam": 69.99,
+        "steam": 34.99,
         "ed": 73.59
       }
     ]
@@ -281,17 +281,17 @@
     "category": "Flugzeuge",
     "image": "https://shared.akamai.https://steamstatic.com1199120/header.jpg",
     "fallbackImage": "",
-    "steamPrice": 69.99,
+    "steamPrice": 48.99,
     "edPrice": 73.59,
     "originalPrice": 69.99,
-    "bestPrice": 69.99,
+    "bestPrice": 48.99,
     "bestShop": "Steam",
     "bestUrl": "https://store.steampowered.com/app/1199120/",
     "steamUrl": "https://store.steampowered.com/app/1199120/",
     "edUrl": "https://www.digitalcombatsimulator.com/en/shop/modules/jf-17/",
-    "discountPercent": 0,
-    "allTimeLow": 69.99,
-    "avgPrice": 69.99,
+    "discountPercent": 30,
+    "allTimeLow": 48.99,
+    "avgPrice": 65.79,
     "lastUpdated": "17.12.2026",
     "history": [
       {
@@ -316,7 +316,7 @@
       },
       {
         "date": "17.12.2026",
-        "steam": 69.99,
+        "steam": 48.99,
         "ed": 73.59
       }
     ]
@@ -419,17 +419,17 @@
     "category": "Flugzeuge",
     "image": "https://shared.akamai.https://steamstatic.com411930/header.jpg",
     "fallbackImage": "https://www.digitalcombatsimulator.com/upload/iblock/0a5/ygxugtd8gssik50slo1mzrefnbji93gv/dcs_ajs37.jpg",
-    "steamPrice": 51.99,
+    "steamPrice": 31.19,
     "edPrice": 55.19,
     "originalPrice": 51.99,
-    "bestPrice": 51.99,
+    "bestPrice": 31.19,
     "bestShop": "Steam",
     "bestUrl": "https://store.steampowered.com/app/411930/",
     "steamUrl": "https://store.steampowered.com/app/411930/",
     "edUrl": "https://www.digitalcombatsimulator.com/en/shop/modules/viggen/",
-    "discountPercent": 0,
-    "allTimeLow": 51.99,
-    "avgPrice": 51.99,
+    "discountPercent": 40,
+    "allTimeLow": 31.19,
+    "avgPrice": 47.83,
     "lastUpdated": "17.12.2026",
     "history": [
       {
@@ -454,7 +454,7 @@
       },
       {
         "date": "17.12.2026",
-        "steam": 51.99,
+        "steam": 31.19,
         "ed": 55.19
       }
     ]
@@ -465,17 +465,17 @@
     "category": "Flugzeuge",
     "image": "https://shared.akamai.https://steamstatic.com316964/header.jpg",
     "fallbackImage": "https://www.digitalcombatsimulator.com/upload/iblock/da2/79fzwiwntzoj4hk31budw1y42nia08z2/dcs_mig21bis.jpg",
-    "steamPrice": 42.99,
+    "steamPrice": 21.49,
     "edPrice": 45.99,
     "originalPrice": 42.99,
-    "bestPrice": 42.99,
+    "bestPrice": 21.49,
     "bestShop": "Steam",
     "bestUrl": "https://store.steampowered.com/app/316964/",
     "steamUrl": "https://store.steampowered.com/app/316964/",
     "edUrl": "https://www.digitalcombatsimulator.com/en/shop/modules/mig21bis/",
-    "discountPercent": 0,
-    "allTimeLow": 42.99,
-    "avgPrice": 42.99,
+    "discountPercent": 50,
+    "allTimeLow": 21.49,
+    "avgPrice": 38.69,
     "lastUpdated": "17.12.2026",
     "history": [
       {
@@ -500,7 +500,7 @@
       },
       {
         "date": "17.12.2026",
-        "steam": 42.99,
+        "steam": 21.49,
         "ed": 45.99
       }
     ]
@@ -511,17 +511,17 @@
     "category": "Flugzeuge",
     "image": "https://shared.akamai.https://steamstatic.com3352080/header.jpg",
     "fallbackImage": "",
-    "steamPrice": 51.99,
+    "steamPrice": 25.99,
     "edPrice": 55.19,
     "originalPrice": 51.99,
-    "bestPrice": 51.99,
+    "bestPrice": 25.99,
     "bestShop": "Steam",
     "bestUrl": "https://store.steampowered.com/app/3352080/",
     "steamUrl": "https://store.steampowered.com/app/3352080/",
     "edUrl": "https://www.digitalcombatsimulator.com/en/shop/modules/f-5e/",
-    "discountPercent": 0,
-    "allTimeLow": 51.99,
-    "avgPrice": 51.99,
+    "discountPercent": 50,
+    "allTimeLow": 25.99,
+    "avgPrice": 46.79,
     "lastUpdated": "17.12.2026",
     "history": [
       {
@@ -546,7 +546,7 @@
       },
       {
         "date": "17.12.2026",
-        "steam": 51.99,
+        "steam": 25.99,
         "ed": 55.19
       }
     ]
@@ -557,17 +557,17 @@
     "category": "Flugzeuge",
     "image": "https://shared.akamai.https://steamstatic.com2893800/header.jpg",
     "fallbackImage": "https://www.digitalcombatsimulator.com/upload/iblock/869/munc6oa2qmis8sygjz477l5xb417huel/dcs_f86f.jpg",
-    "steamPrice": 12.99,
+    "steamPrice": 6.49,
     "edPrice": 45.99,
     "originalPrice": 12.99,
-    "bestPrice": 12.99,
+    "bestPrice": 6.49,
     "bestShop": "Steam",
     "bestUrl": "https://store.steampowered.com/app/2893800/",
     "steamUrl": "https://store.steampowered.com/app/2893800/",
     "edUrl": "https://www.digitalcombatsimulator.com/en/shop/modules/sabre/",
-    "discountPercent": 0,
-    "allTimeLow": 12.99,
-    "avgPrice": 12.99,
+    "discountPercent": 50,
+    "allTimeLow": 6.49,
+    "avgPrice": 11.69,
     "lastUpdated": "17.12.2026",
     "history": [
       {
@@ -592,7 +592,7 @@
       },
       {
         "date": "17.12.2026",
-        "steam": 12.99,
+        "steam": 6.49,
         "ed": 45.99
       }
     ]
@@ -603,17 +603,17 @@
     "category": "Flugzeuge",
     "image": "https://shared.akamai.https://steamstatic.com316967/header.jpg",
     "fallbackImage": "https://www.digitalcombatsimulator.com/upload/iblock/5c1/w44n212tfiizbel6wm3wxq8c5vp94mou/dcs_mig15.jpg",
-    "steamPrice": 42.99,
+    "steamPrice": 21.49,
     "edPrice": 45.99,
     "originalPrice": 42.99,
-    "bestPrice": 42.99,
+    "bestPrice": 21.49,
     "bestShop": "Steam",
     "bestUrl": "https://store.steampowered.com/app/316967/",
     "steamUrl": "https://store.steampowered.com/app/316967/",
     "edUrl": "https://www.digitalcombatsimulator.com/en/shop/modules/mig15bis/",
-    "discountPercent": 0,
-    "allTimeLow": 42.99,
-    "avgPrice": 42.99,
+    "discountPercent": 50,
+    "allTimeLow": 21.49,
+    "avgPrice": 38.69,
     "lastUpdated": "17.12.2026",
     "history": [
       {
@@ -638,7 +638,7 @@
       },
       {
         "date": "17.12.2026",
-        "steam": 42.99,
+        "steam": 21.49,
         "ed": 45.99
       }
     ]
@@ -741,17 +741,17 @@
     "category": "Flugzeuge",
     "image": "https://shared.akamai.https://steamstatic.com2147490/header.jpg",
     "fallbackImage": "https://www.digitalcombatsimulator.com/upload/iblock/260/mh5hjwmsg70yy061kk9kgkasv3td38rl/dcs_mb339.jpg",
-    "steamPrice": 51.99,
+    "steamPrice": 25.99,
     "edPrice": 55.19,
     "originalPrice": 51.99,
-    "bestPrice": 51.99,
+    "bestPrice": 25.99,
     "bestShop": "Steam",
     "bestUrl": "https://store.steampowered.com/app/2147490/",
     "steamUrl": "https://store.steampowered.com/app/2147490/",
     "edUrl": "https://www.digitalcombatsimulator.com/en/shop/modules/mb-339/",
-    "discountPercent": 0,
-    "allTimeLow": 51.99,
-    "avgPrice": 51.99,
+    "discountPercent": 50,
+    "allTimeLow": 25.99,
+    "avgPrice": 46.79,
     "lastUpdated": "17.12.2026",
     "history": [
       {
@@ -776,7 +776,7 @@
       },
       {
         "date": "17.12.2026",
-        "steam": 51.99,
+        "steam": 25.99,
         "ed": 55.19
       }
     ]
@@ -787,17 +787,17 @@
     "category": "Flugzeuge",
     "image": "https://shared.akamai.https://steamstatic.com316965/header.jpg",
     "fallbackImage": "https://www.digitalcombatsimulator.com/upload/iblock/a06/d7ho4xrx15j8046pqtqs5eodf0i1q391/dcs_l39.jpg",
-    "steamPrice": 51.99,
+    "steamPrice": 25.99,
     "edPrice": 45.99,
     "originalPrice": 51.99,
-    "bestPrice": 45.99,
-    "bestShop": "Eagle Dynamics",
-    "bestUrl": "https://www.digitalcombatsimulator.com/en/shop/modules/albatros/",
+    "bestPrice": 25.99,
+    "bestShop": "Steam",
+    "bestUrl": "https://store.steampowered.com/app/316965/",
     "steamUrl": "https://store.steampowered.com/app/316965/",
     "edUrl": "https://www.digitalcombatsimulator.com/en/shop/modules/albatros/",
-    "discountPercent": 12,
-    "allTimeLow": 45.99,
-    "avgPrice": 45.99,
+    "discountPercent": 50,
+    "allTimeLow": 25.99,
+    "avgPrice": 41.99,
     "lastUpdated": "17.12.2026",
     "history": [
       {
@@ -822,7 +822,7 @@
       },
       {
         "date": "17.12.2026",
-        "steam": 51.99,
+        "steam": 25.99,
         "ed": 45.99
       }
     ]
@@ -833,17 +833,17 @@
     "category": "Flugzeuge",
     "image": "https://shared.akamai.https://steamstatic.com223770/header.jpg",
     "fallbackImage": "https://www.digitalcombatsimulator.com/upload/iblock/ba4/j5zapc8x5g2j0qmzckjd837ucg9x7nzz/dcs_p51d.png",
-    "steamPrice": 42.99,
+    "steamPrice": 21.49,
     "edPrice": 27.59,
     "originalPrice": 42.99,
-    "bestPrice": 27.59,
-    "bestShop": "Eagle Dynamics",
-    "bestUrl": "https://www.digitalcombatsimulator.com/en/shop/modules/dcs_p51d_mustang/",
+    "bestPrice": 21.49,
+    "bestShop": "Steam",
+    "bestUrl": "https://store.steampowered.com/app/223770/",
     "steamUrl": "https://store.steampowered.com/app/223770/",
     "edUrl": "https://www.digitalcombatsimulator.com/en/shop/modules/dcs_p51d_mustang/",
-    "discountPercent": 36,
-    "allTimeLow": 27.59,
-    "avgPrice": 27.59,
+    "discountPercent": 50,
+    "allTimeLow": 21.49,
+    "avgPrice": 26.37,
     "lastUpdated": "17.12.2026",
     "history": [
       {
@@ -868,7 +868,7 @@
       },
       {
         "date": "17.12.2026",
-        "steam": 42.99,
+        "steam": 21.49,
         "ed": 27.59
       }
     ]
@@ -879,17 +879,17 @@
     "category": "Flugzeuge",
     "image": "https://shared.akamai.https://steamstatic.com411920/header.jpg",
     "fallbackImage": "https://www.digitalcombatsimulator.com/upload/iblock/825/gzks960vsg436aqnor87rif6w1gd19qu/dcs_spitfiremk.ix.jpg",
-    "steamPrice": 42.99,
+    "steamPrice": 21.49,
     "edPrice": 45.99,
     "originalPrice": 42.99,
-    "bestPrice": 42.99,
+    "bestPrice": 21.49,
     "bestShop": "Steam",
     "bestUrl": "https://store.steampowered.com/app/411920/",
     "steamUrl": "https://store.steampowered.com/app/411920/",
     "edUrl": "https://www.digitalcombatsimulator.com/en/shop/modules/spitfire/",
-    "discountPercent": 0,
-    "allTimeLow": 42.99,
-    "avgPrice": 42.99,
+    "discountPercent": 50,
+    "allTimeLow": 21.49,
+    "avgPrice": 38.69,
     "lastUpdated": "17.12.2026",
     "history": [
       {
@@ -914,7 +914,7 @@
       },
       {
         "date": "17.12.2026",
-        "steam": 42.99,
+        "steam": 21.49,
         "ed": 45.99
       }
     ]
@@ -925,17 +925,17 @@
     "category": "Flugzeuge",
     "image": "https://shared.akamai.https://steamstatic.com316960/header.jpg",
     "fallbackImage": "https://www.digitalcombatsimulator.com/upload/iblock/e41/uilitpift1u6yjbovozuxa3q2gb7j7to/dcs_bf109.jpg",
-    "steamPrice": 42.99,
+    "steamPrice": 21.49,
     "edPrice": 45.99,
     "originalPrice": 42.99,
-    "bestPrice": 42.99,
+    "bestPrice": 21.49,
     "bestShop": "Steam",
     "bestUrl": "https://store.steampowered.com/app/316960/",
     "steamUrl": "https://store.steampowered.com/app/316960/",
     "edUrl": "https://www.digitalcombatsimulator.com/en/shop/modules/kurfurst/",
-    "discountPercent": 0,
-    "allTimeLow": 42.99,
-    "avgPrice": 42.99,
+    "discountPercent": 50,
+    "allTimeLow": 21.49,
+    "avgPrice": 38.69,
     "lastUpdated": "17.12.2026",
     "history": [
       {
@@ -960,7 +960,7 @@
       },
       {
         "date": "17.12.2026",
-        "steam": 42.99,
+        "steam": 21.49,
         "ed": 45.99
       }
     ]
@@ -971,17 +971,17 @@
     "category": "Flugzeuge",
     "image": "https://shared.akamai.https://steamstatic.com250990/header.jpg",
     "fallbackImage": "https://www.digitalcombatsimulator.com/upload/iblock/0c8/23vguoo1mntq73aj2sot8czwsyys4bav/dcs_fw190.jpg",
-    "steamPrice": 42.99,
+    "steamPrice": 21.49,
     "edPrice": 45.99,
     "originalPrice": 42.99,
-    "bestPrice": 42.99,
+    "bestPrice": 21.49,
     "bestShop": "Steam",
     "bestUrl": "https://store.steampowered.com/app/250990/",
     "steamUrl": "https://store.steampowered.com/app/250990/",
     "edUrl": "https://www.digitalcombatsimulator.com/en/shop/modules/dora/",
-    "discountPercent": 0,
-    "allTimeLow": 42.99,
-    "avgPrice": 42.99,
+    "discountPercent": 50,
+    "allTimeLow": 21.49,
+    "avgPrice": 38.69,
     "lastUpdated": "17.12.2026",
     "history": [
       {
@@ -1006,7 +1006,7 @@
       },
       {
         "date": "17.12.2026",
-        "steam": 42.99,
+        "steam": 21.49,
         "ed": 45.99
       }
     ]
@@ -1017,17 +1017,17 @@
     "category": "Flugzeuge",
     "image": "https://shared.akamai.https://steamstatic.com1724230/header.jpg",
     "fallbackImage": "https://www.digitalcombatsimulator.com/upload/iblock/e45/kd801gglnghmmyd9uoj3nrn7b3gv0c7i/dcs_mosquitofbvi.jpg",
-    "steamPrice": 42.99,
+    "steamPrice": 25.79,
     "edPrice": 55.19,
     "originalPrice": 42.99,
-    "bestPrice": 42.99,
+    "bestPrice": 25.79,
     "bestShop": "Steam",
     "bestUrl": "https://store.steampowered.com/app/1724230/",
     "steamUrl": "https://store.steampowered.com/app/1724230/",
     "edUrl": "https://www.digitalcombatsimulator.com/en/shop/modules/mosquito/",
-    "discountPercent": 0,
-    "allTimeLow": 42.99,
-    "avgPrice": 42.99,
+    "discountPercent": 40,
+    "allTimeLow": 25.79,
+    "avgPrice": 39.55,
     "lastUpdated": "17.12.2026",
     "history": [
       {
@@ -1052,7 +1052,7 @@
       },
       {
         "date": "17.12.2026",
-        "steam": 42.99,
+        "steam": 25.79,
         "ed": 55.19
       }
     ]
@@ -1063,17 +1063,17 @@
     "category": "Flugzeuge",
     "image": "https://shared.akamai.https://steamstatic.com1120304/header.jpg",
     "fallbackImage": "https://www.digitalcombatsimulator.com/upload/iblock/866/2c8zlky1nzxmsnukkrw5jf7ppmpq7zf0/dcs_p47d.jpg",
-    "steamPrice": 42.99,
+    "steamPrice": 21.49,
     "edPrice": 45.99,
     "originalPrice": 42.99,
-    "bestPrice": 42.99,
+    "bestPrice": 21.49,
     "bestShop": "Steam",
     "bestUrl": "https://store.steampowered.com/app/1120304/",
     "steamUrl": "https://store.steampowered.com/app/1120304/",
     "edUrl": "https://www.digitalcombatsimulator.com/en/shop/modules/thunderbolt/",
-    "discountPercent": 0,
-    "allTimeLow": 42.99,
-    "avgPrice": 42.99,
+    "discountPercent": 50,
+    "allTimeLow": 21.49,
+    "avgPrice": 38.69,
     "lastUpdated": "17.12.2026",
     "history": [
       {
@@ -1098,7 +1098,7 @@
       },
       {
         "date": "17.12.2026",
-        "steam": 42.99,
+        "steam": 21.49,
         "ed": 45.99
       }
     ]
@@ -1109,17 +1109,17 @@
     "category": "Helikopter",
     "image": "https://shared.akamai.https://steamstatic.com1770580/header.jpg",
     "fallbackImage": "https://www.digitalcombatsimulator.com/upload/iblock/0b3/hx1c0sbvclhebodhxxwh7gnh0koo3bq2/dcs_ah64.jpg",
-    "steamPrice": 54.99,
+    "steamPrice": 34.09,
     "edPrice": 55.19,
     "originalPrice": 54.99,
-    "bestPrice": 54.99,
+    "bestPrice": 34.09,
     "bestShop": "Steam",
     "bestUrl": "https://store.steampowered.com/app/1770580/",
     "steamUrl": "https://store.steampowered.com/app/1770580/",
     "edUrl": "https://www.digitalcombatsimulator.com/en/shop/modules/ah-64d/",
-    "discountPercent": 0,
-    "allTimeLow": 54.99,
-    "avgPrice": 54.99,
+    "discountPercent": 38,
+    "allTimeLow": 34.09,
+    "avgPrice": 50.81,
     "lastUpdated": "17.12.2026",
     "history": [
       {
@@ -1144,7 +1144,7 @@
       },
       {
         "date": "17.12.2026",
-        "steam": 54.99,
+        "steam": 34.09,
         "ed": 55.19
       }
     ]
@@ -1155,17 +1155,17 @@
     "category": "Helikopter",
     "image": "https://shared.akamai.https://steamstatic.com1593360/header.jpg",
     "fallbackImage": "https://www.digitalcombatsimulator.com/upload/iblock/17b/veg8wn67rky1dg2hbpuday5slt9xkrs5/dcs_mi24p.jpg",
-    "steamPrice": 51.99,
+    "steamPrice": 30.15,
     "edPrice": 64.39,
     "originalPrice": 51.99,
-    "bestPrice": 51.99,
+    "bestPrice": 30.15,
     "bestShop": "Steam",
     "bestUrl": "https://store.steampowered.com/app/1593360/",
     "steamUrl": "https://store.steampowered.com/app/1593360/",
     "edUrl": "https://www.digitalcombatsimulator.com/en/shop/modules/hind/",
-    "discountPercent": 0,
-    "allTimeLow": 51.99,
-    "avgPrice": 51.99,
+    "discountPercent": 42,
+    "allTimeLow": 30.15,
+    "avgPrice": 47.62,
     "lastUpdated": "17.12.2026",
     "history": [
       {
@@ -1190,7 +1190,7 @@
       },
       {
         "date": "17.12.2026",
-        "steam": 51.99,
+        "steam": 30.15,
         "ed": 64.39
       }
     ]
@@ -1201,17 +1201,17 @@
     "category": "Helikopter",
     "image": "https://shared.akamai.https://steamstatic.com2214600/header.jpg",
     "fallbackImage": "https://www.digitalcombatsimulator.com/upload/iblock/6e3/zlujbkkfcowqu4klh1ncvijc0v6pws29/dcs_bs3.png",
-    "steamPrice": 59.99,
+    "steamPrice": 29.99,
     "edPrice": 64.39,
     "originalPrice": 59.99,
-    "bestPrice": 59.99,
+    "bestPrice": 29.99,
     "bestShop": "Steam",
     "bestUrl": "https://store.steampowered.com/app/2214600/",
     "steamUrl": "https://store.steampowered.com/app/2214600/",
     "edUrl": "https://www.digitalcombatsimulator.com/en/shop/modules/black_shark_3/",
-    "discountPercent": 0,
-    "allTimeLow": 59.99,
-    "avgPrice": 59.99,
+    "discountPercent": 50,
+    "allTimeLow": 29.99,
+    "avgPrice": 53.99,
     "lastUpdated": "17.12.2026",
     "history": [
       {
@@ -1236,7 +1236,7 @@
       },
       {
         "date": "17.12.2026",
-        "steam": 59.99,
+        "steam": 29.99,
         "ed": 64.39
       }
     ]
@@ -1247,17 +1247,17 @@
     "category": "Helikopter",
     "image": "https://shared.akamai.https://steamstatic.com240500/header.jpg",
     "fallbackImage": "https://www.digitalcombatsimulator.com/upload/iblock/e7f/h5j2i44qtz320up01rm4nxyntnej6od2/dcs_uh1h.jpg",
-    "steamPrice": 42.99,
+    "steamPrice": 21.49,
     "edPrice": 45.99,
     "originalPrice": 42.99,
-    "bestPrice": 42.99,
+    "bestPrice": 21.49,
     "bestShop": "Steam",
     "bestUrl": "https://store.steampowered.com/app/240500/",
     "steamUrl": "https://store.steampowered.com/app/240500/",
     "edUrl": "https://www.digitalcombatsimulator.com/en/shop/modules/dcs_uh1h_huey/",
-    "discountPercent": 0,
-    "allTimeLow": 42.99,
-    "avgPrice": 42.99,
+    "discountPercent": 50,
+    "allTimeLow": 21.49,
+    "avgPrice": 38.69,
     "lastUpdated": "17.12.2026",
     "history": [
       {
@@ -1282,7 +1282,7 @@
       },
       {
         "date": "17.12.2026",
-        "steam": 42.99,
+        "steam": 21.49,
         "ed": 45.99
       }
     ]
@@ -1293,17 +1293,17 @@
     "category": "Helikopter",
     "image": "https://shared.akamai.https://steamstatic.com1690513/header.jpg",
     "fallbackImage": "https://www.digitalcombatsimulator.com/upload/iblock/804/qs5wdnq82lhlzlit19aeumwrlb53yb6y/dcs_mi8.jpg",
-    "steamPrice": 4.99,
+    "steamPrice": 2.49,
     "edPrice": 45.99,
     "originalPrice": 4.99,
-    "bestPrice": 4.99,
+    "bestPrice": 2.49,
     "bestShop": "Steam",
     "bestUrl": "https://store.steampowered.com/app/1690513/",
     "steamUrl": "https://store.steampowered.com/app/1690513/",
     "edUrl": "https://www.digitalcombatsimulator.com/en/shop/modules/dcs_mi8mtv2_magnificent_eight/",
-    "discountPercent": 0,
-    "allTimeLow": 4.99,
-    "avgPrice": 4.99,
+    "discountPercent": 50,
+    "allTimeLow": 2.49,
+    "avgPrice": 4.49,
     "lastUpdated": "17.12.2026",
     "history": [
       {
@@ -1328,7 +1328,7 @@
       },
       {
         "date": "17.12.2026",
-        "steam": 4.99,
+        "steam": 2.49,
         "ed": 45.99
       }
     ]
@@ -1431,17 +1431,17 @@
     "category": "Helikopter",
     "image": "https://shared.akamai.https://steamstatic.com2943690/header.jpg",
     "fallbackImage": "",
-    "steamPrice": 46.99,
+    "steamPrice": 29.6,
     "edPrice": 64.39,
     "originalPrice": 46.99,
-    "bestPrice": 46.99,
+    "bestPrice": 29.6,
     "bestShop": "Steam",
     "bestUrl": "https://store.steampowered.com/app/2943690/",
     "steamUrl": "https://store.steampowered.com/app/2943690/",
     "edUrl": "https://www.digitalcombatsimulator.com/en/shop/modules/chinook/",
-    "discountPercent": 0,
-    "allTimeLow": 46.99,
-    "avgPrice": 46.99,
+    "discountPercent": 37,
+    "allTimeLow": 29.6,
+    "avgPrice": 43.51,
     "lastUpdated": "17.12.2026",
     "history": [
       {
@@ -1466,7 +1466,7 @@
       },
       {
         "date": "17.12.2026",
-        "steam": 46.99,
+        "steam": 29.6,
         "ed": 64.39
       }
     ]
@@ -1477,17 +1477,17 @@
     "category": "Karten",
     "image": "https://shared.akamai.https://steamstatic.com1120300/header.jpg",
     "fallbackImage": "https://www.digitalcombatsimulator.com/upload/iblock/73a/eive9njn7yh51939yef8r9wl5u1xy2q8/dcs_syria.jpg",
-    "steamPrice": 51.99,
+    "steamPrice": 41.59,
     "edPrice": 55.19,
     "originalPrice": 51.99,
-    "bestPrice": 51.99,
+    "bestPrice": 41.59,
     "bestShop": "Steam",
     "bestUrl": "https://store.steampowered.com/app/1120300/",
     "steamUrl": "https://store.steampowered.com/app/1120300/",
     "edUrl": "https://www.digitalcombatsimulator.com/en/shop/terrains/syria_terrain/",
-    "discountPercent": 0,
-    "allTimeLow": 51.99,
-    "avgPrice": 51.99,
+    "discountPercent": 20,
+    "allTimeLow": 41.59,
+    "avgPrice": 49.91,
     "lastUpdated": "17.12.2026",
     "history": [
       {
@@ -1512,7 +1512,7 @@
       },
       {
         "date": "17.12.2026",
-        "steam": 51.99,
+        "steam": 41.59,
         "ed": 55.19
       }
     ]
@@ -1523,17 +1523,17 @@
     "category": "Karten",
     "image": "https://shared.akamai.https://steamstatic.com411890/header.jpg",
     "fallbackImage": "https://www.digitalcombatsimulator.com/upload/iblock/b7a/bk8l1vzmm9yt4s4l2l9w0s4jddbhxsoa/dcs_persian_gulf.jpg",
-    "steamPrice": 42.99,
+    "steamPrice": 21.49,
     "edPrice": 45.99,
     "originalPrice": 42.99,
-    "bestPrice": 42.99,
+    "bestPrice": 21.49,
     "bestShop": "Steam",
     "bestUrl": "https://store.steampowered.com/app/411890/",
     "steamUrl": "https://store.steampowered.com/app/411890/",
     "edUrl": "https://www.digitalcombatsimulator.com/en/shop/terrains/persiangulf_terrain/",
-    "discountPercent": 0,
-    "allTimeLow": 42.99,
-    "avgPrice": 42.99,
+    "discountPercent": 50,
+    "allTimeLow": 21.49,
+    "avgPrice": 38.69,
     "lastUpdated": "17.12.2026",
     "history": [
       {
@@ -1558,7 +1558,7 @@
       },
       {
         "date": "17.12.2026",
-        "steam": 42.99,
+        "steam": 21.49,
         "ed": 45.99
       }
     ]
@@ -1569,17 +1569,17 @@
     "category": "Karten",
     "image": "https://shared.akamai.https://steamstatic.com411891/header.jpg",
     "fallbackImage": "https://www.digitalcombatsimulator.com/upload/iblock/027/a7j3l2c43xvxmcuk1cqk2c8elvqwiqlx/dcs_nevada.jpg",
-    "steamPrice": 42.99,
+    "steamPrice": 21.49,
     "edPrice": 45.99,
     "originalPrice": 42.99,
-    "bestPrice": 42.99,
+    "bestPrice": 21.49,
     "bestShop": "Steam",
     "bestUrl": "https://store.steampowered.com/app/411891/",
     "steamUrl": "https://store.steampowered.com/app/411891/",
     "edUrl": "https://www.digitalcombatsimulator.com/en/shop/terrains/nttr_terrain/",
-    "discountPercent": 0,
-    "allTimeLow": 42.99,
-    "avgPrice": 42.99,
+    "discountPercent": 50,
+    "allTimeLow": 21.49,
+    "avgPrice": 38.69,
     "lastUpdated": "17.12.2026",
     "history": [
       {
@@ -1604,7 +1604,7 @@
       },
       {
         "date": "17.12.2026",
-        "steam": 42.99,
+        "steam": 21.49,
         "ed": 45.99
       }
     ]
@@ -1615,17 +1615,17 @@
     "category": "Karten",
     "image": "https://shared.akamai.https://steamstatic.com1120301/header.jpg",
     "fallbackImage": "https://www.digitalcombatsimulator.com/upload/iblock/18b/qlt763eoc2kcjwa5o00nrr73hvjhqsze/dcs_thechannel.jpg",
-    "steamPrice": 33.99,
+    "steamPrice": 21.07,
     "edPrice": 45.99,
     "originalPrice": 33.99,
-    "bestPrice": 33.99,
+    "bestPrice": 21.07,
     "bestShop": "Steam",
     "bestUrl": "https://store.steampowered.com/app/1120301/",
     "steamUrl": "https://store.steampowered.com/app/1120301/",
     "edUrl": "https://www.digitalcombatsimulator.com/en/shop/terrains/the_channel_terrain/",
-    "discountPercent": 0,
-    "allTimeLow": 33.99,
-    "avgPrice": 33.99,
+    "discountPercent": 38,
+    "allTimeLow": 21.07,
+    "avgPrice": 31.41,
     "lastUpdated": "17.12.2026",
     "history": [
       {
@@ -1650,7 +1650,7 @@
       },
       {
         "date": "17.12.2026",
-        "steam": 33.99,
+        "steam": 21.07,
         "ed": 45.99
       }
     ]
@@ -1661,17 +1661,17 @@
     "category": "Karten",
     "image": "https://shared.akamai.https://steamstatic.com2399880/header.jpg",
     "fallbackImage": "",
-    "steamPrice": 51.99,
+    "steamPrice": 36.39,
     "edPrice": 55.19,
     "originalPrice": 51.99,
-    "bestPrice": 51.99,
+    "bestPrice": 36.39,
     "bestShop": "Steam",
     "bestUrl": "https://store.steampowered.com/app/2399880/",
     "steamUrl": "https://store.steampowered.com/app/2399880/",
     "edUrl": "https://www.digitalcombatsimulator.com/en/shop/terrains/normandy_2_terrain/",
-    "discountPercent": 0,
-    "allTimeLow": 51.99,
-    "avgPrice": 51.99,
+    "discountPercent": 30,
+    "allTimeLow": 36.39,
+    "avgPrice": 48.87,
     "lastUpdated": "17.12.2026",
     "history": [
       {
@@ -1696,7 +1696,7 @@
       },
       {
         "date": "17.12.2026",
-        "steam": 51.99,
+        "steam": 36.39,
         "ed": 55.19
       }
     ]
@@ -1707,17 +1707,17 @@
     "category": "Karten",
     "image": "https://shared.akamai.https://steamstatic.com2017210/header.jpg",
     "fallbackImage": "https://www.digitalcombatsimulator.com/upload/iblock/3ad/eilcph9yx4ssqr60wo55pghqnailwv98/dcs-world-south-atlantic-terrain.jpg",
-    "steamPrice": 46.99,
+    "steamPrice": 28.19,
     "edPrice": 64.39,
     "originalPrice": 46.99,
-    "bestPrice": 46.99,
+    "bestPrice": 28.19,
     "bestShop": "Steam",
     "bestUrl": "https://store.steampowered.com/app/2017210/",
     "steamUrl": "https://store.steampowered.com/app/2017210/",
     "edUrl": "https://www.digitalcombatsimulator.com/en/shop/terrains/south_atlantic_terrain/",
-    "discountPercent": 0,
-    "allTimeLow": 46.99,
-    "avgPrice": 46.99,
+    "discountPercent": 40,
+    "allTimeLow": 28.19,
+    "avgPrice": 43.23,
     "lastUpdated": "17.12.2026",
     "history": [
       {
@@ -1742,7 +1742,7 @@
       },
       {
         "date": "17.12.2026",
-        "steam": 46.99,
+        "steam": 28.19,
         "ed": 64.39
       }
     ]
@@ -1799,17 +1799,17 @@
     "category": "Karten",
     "image": "https://shared.akamai.https://steamstatic.com2778890/header.jpg",
     "fallbackImage": "https://www.digitalcombatsimulator.com/upload/iblock/58f/nr5r72beq09b899xgq84u52g9t2zab4u/dcs-world-kola-terrain.jpg",
-    "steamPrice": 59.99,
+    "steamPrice": 38.99,
     "edPrice": 64.39,
     "originalPrice": 59.99,
-    "bestPrice": 59.99,
+    "bestPrice": 38.99,
     "bestShop": "Steam",
     "bestUrl": "https://store.steampowered.com/app/2778890/",
     "steamUrl": "https://store.steampowered.com/app/2778890/",
     "edUrl": "https://www.digitalcombatsimulator.com/en/shop/terrains/kola_terrain/",
-    "discountPercent": 0,
-    "allTimeLow": 59.99,
-    "avgPrice": 59.99,
+    "discountPercent": 35,
+    "allTimeLow": 38.99,
+    "avgPrice": 55.79,
     "lastUpdated": "17.12.2026",
     "history": [
       {
@@ -1834,7 +1834,7 @@
       },
       {
         "date": "17.12.2026",
-        "steam": 59.99,
+        "steam": 38.99,
         "ed": 64.39
       }
     ]
@@ -1845,17 +1845,17 @@
     "category": "Karten",
     "image": "https://shared.akamai.https://steamstatic.com3060140/header.jpg",
     "fallbackImage": "https://www.digitalcombatsimulator.com/upload/iblock/616/y3won9j1ez3k7697p93fi6givdldqb7h/dcs-world-afghanistan-terrain.jpg",
-    "steamPrice": 25.99,
+    "steamPrice": 12.99,
     "edPrice": 64.39,
     "originalPrice": 25.99,
-    "bestPrice": 25.99,
+    "bestPrice": 12.99,
     "bestShop": "Steam",
     "bestUrl": "https://store.steampowered.com/app/3060140/",
     "steamUrl": "https://store.steampowered.com/app/3060140/",
     "edUrl": "https://www.digitalcombatsimulator.com/en/shop/terrains/afghanistan_terrain/",
-    "discountPercent": 0,
-    "allTimeLow": 25.99,
-    "avgPrice": 25.99,
+    "discountPercent": 50,
+    "allTimeLow": 12.99,
+    "avgPrice": 23.39,
     "lastUpdated": "17.12.2026",
     "history": [
       {
@@ -1880,7 +1880,7 @@
       },
       {
         "date": "17.12.2026",
-        "steam": 25.99,
+        "steam": 12.99,
         "ed": 64.39
       }
     ]
@@ -1891,17 +1891,17 @@
     "category": "Karten",
     "image": "https://shared.akamai.https://steamstatic.com3248970/header.jpg",
     "fallbackImage": "https://www.digitalcombatsimulator.com/upload/iblock/e6f/k7hyx955w03wy09jlsw2rthah6euibhz/dcs-world-iraq-terrain.jpg",
-    "steamPrice": 33.99,
+    "steamPrice": 16.99,
     "edPrice": 64.39,
     "originalPrice": 33.99,
-    "bestPrice": 33.99,
+    "bestPrice": 16.99,
     "bestShop": "Steam",
     "bestUrl": "https://store.steampowered.com/app/3248970/",
     "steamUrl": "https://store.steampowered.com/app/3248970/",
     "edUrl": "https://www.digitalcombatsimulator.com/en/shop/terrains/iraq_terrain/",
-    "discountPercent": 0,
-    "allTimeLow": 33.99,
-    "avgPrice": 33.99,
+    "discountPercent": 50,
+    "allTimeLow": 16.99,
+    "avgPrice": 30.59,
     "lastUpdated": "17.12.2026",
     "history": [
       {
@@ -1926,7 +1926,7 @@
       },
       {
         "date": "17.12.2026",
-        "steam": 33.99,
+        "steam": 16.99,
         "ed": 64.39
       }
     ]
