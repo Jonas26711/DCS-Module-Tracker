@@ -125,19 +125,19 @@
     "id": "f14",
     "name": "DCS: F-14 Tomcat",
     "category": "Flugzeuge",
-    "image": "https://shared.akamai.https://steamstatic.com411893/header.jpg",
+    "image": "https://shared.akamai.https://steamstatic.com4907940/header.jpg",
     "fallbackImage": "https://www.digitalcombatsimulator.com/upload/iblock/56e/2a6ff786o1tg7aoq20efuxqu297kecmm/dcs_f14.jpg",
-    "steamPrice": 41.99,
+    "steamPrice": 48.99,
     "edPrice": 73.59,
-    "originalPrice": 69.99,
-    "bestPrice": 41.99,
+    "originalPrice": 48.99,
+    "bestPrice": 48.99,
     "bestShop": "Steam",
-    "bestUrl": "https://store.steampowered.com/app/411893/",
-    "steamUrl": "https://store.steampowered.com/app/411893/",
+    "bestUrl": "https://store.steampowered.com/app/4907940/",
+    "steamUrl": "https://store.steampowered.com/app/4907940/",
     "edUrl": "https://www.digitalcombatsimulator.com/en/shop/modules/tomcat/",
-    "discountPercent": 40,
+    "discountPercent": 0,
     "allTimeLow": 41.99,
-    "avgPrice": 47.24,
+    "avgPrice": 48.12,
     "lastUpdated": "20.12.2026",
     "history": [
       {
@@ -177,7 +177,7 @@
       },
       {
         "date": "20.12.2026",
-        "steam": 41.99,
+        "steam": 48.99,
         "ed": 73.59
       }
     ]
@@ -735,19 +735,19 @@
     "id": "f86f",
     "name": "DCS: F-86F Sabre",
     "category": "Flugzeuge",
-    "image": "https://shared.akamai.https://steamstatic.com2893800/header.jpg",
+    "image": "https://shared.akamai.https://steamstatic.com306240/header.jpg",
     "fallbackImage": "https://www.digitalcombatsimulator.com/upload/iblock/869/munc6oa2qmis8sygjz477l5xb417huel/dcs_f86f.jpg",
-    "steamPrice": 6.49,
+    "steamPrice": 21.49,
     "edPrice": 45.99,
-    "originalPrice": 12.99,
-    "bestPrice": 6.49,
+    "originalPrice": 42.99,
+    "bestPrice": 21.49,
     "bestShop": "Steam",
-    "bestUrl": "https://store.steampowered.com/app/2893800/",
-    "steamUrl": "https://store.steampowered.com/app/2893800/",
+    "bestUrl": "https://store.steampowered.com/app/306240/",
+    "steamUrl": "https://store.steampowered.com/app/306240/",
     "edUrl": "https://www.digitalcombatsimulator.com/en/shop/modules/sabre/",
     "discountPercent": 50,
     "allTimeLow": 6.49,
-    "avgPrice": 9.74,
+    "avgPrice": 11.61,
     "lastUpdated": "20.12.2026",
     "history": [
       {
@@ -787,7 +787,7 @@
       },
       {
         "date": "20.12.2026",
-        "steam": 6.49,
+        "steam": 21.49,
         "ed": 45.99
       }
     ]
