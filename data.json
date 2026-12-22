@@ -855,19 +855,19 @@
     "id": "f86f",
     "name": "DCS: F-86F Sabre",
     "category": "Flugzeuge",
-    "image": "https://shared.akamai.https://steamstatic.com2893800/header.jpg",
+    "image": "https://shared.akamai.https://steamstatic.com306240/header.jpg",
     "fallbackImage": "https://www.digitalcombatsimulator.com/upload/iblock/869/munc6oa2qmis8sygjz477l5xb417huel/dcs_f86f.jpg",
-    "steamPrice": 6.49,
+    "steamPrice": 21.49,
     "edPrice": 45.99,
-    "originalPrice": 12.99,
-    "bestPrice": 6.49,
+    "originalPrice": 42.99,
+    "bestPrice": 21.49,
     "bestShop": "Steam",
-    "bestUrl": "https://store.steampowered.com/app/2893800/",
-    "steamUrl": "https://store.steampowered.com/app/2893800/",
+    "bestUrl": "https://store.steampowered.com/app/306240/",
+    "steamUrl": "https://store.steampowered.com/app/306240/",
     "edUrl": "https://www.digitalcombatsimulator.com/en/shop/modules/sabre/",
     "discountPercent": 50,
     "allTimeLow": 6.49,
-    "avgPrice": 10.59,
+    "avgPrice": 12.09,
     "lastUpdated": "22.12.2026",
     "history": [
       {
@@ -917,7 +917,7 @@
       },
       {
         "date": "22.12.2026",
-        "steam": 6.49,
+        "steam": 21.49,
         "ed": 45.99
       }
     ]
