@@ -165,19 +165,19 @@
     "id": "f14",
     "name": "DCS: F-14 Tomcat",
     "category": "Flugzeuge",
-    "image": "https://shared.akamai.https://steamstatic.com4907940/header.jpg",
+    "image": "https://shared.akamai.https://steamstatic.com411893/header.jpg",
     "fallbackImage": "https://www.digitalcombatsimulator.com/upload/iblock/56e/2a6ff786o1tg7aoq20efuxqu297kecmm/dcs_f14.jpg",
-    "steamPrice": 48.99,
+    "steamPrice": 41.99,
     "edPrice": 73.59,
-    "originalPrice": 48.99,
-    "bestPrice": 48.99,
+    "originalPrice": 69.99,
+    "bestPrice": 41.99,
     "bestShop": "Steam",
-    "bestUrl": "https://store.steampowered.com/app/4907940/",
-    "steamUrl": "https://store.steampowered.com/app/4907940/",
+    "bestUrl": "https://store.steampowered.com/app/411893/",
+    "steamUrl": "https://store.steampowered.com/app/411893/",
     "edUrl": "https://www.digitalcombatsimulator.com/en/shop/modules/tomcat/",
-    "discountPercent": 0,
+    "discountPercent": 40,
     "allTimeLow": 41.99,
-    "avgPrice": 47.82,
+    "avgPrice": 47.24,
     "lastUpdated": "24.12.2026",
     "history": [
       {
@@ -237,7 +237,7 @@
       },
       {
         "date": "24.12.2026",
-        "steam": 48.99,
+        "steam": 41.99,
         "ed": 73.59
       }
     ]
