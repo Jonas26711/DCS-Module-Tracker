@@ -1059,19 +1059,19 @@
     "id": "f5e",
     "name": "DCS: F-5E Tiger II",
     "category": "Flugzeuge",
-    "image": "https://shared.akamai.https://steamstatic.com3352080/header.jpg",
+    "image": "https://shared.akamai.https://steamstatic.com2893810/header.jpg",
     "fallbackImage": "",
-    "steamPrice": 25.99,
+    "steamPrice": 6.49,
     "edPrice": 55.19,
-    "originalPrice": 51.99,
-    "bestPrice": 25.99,
+    "originalPrice": 12.99,
+    "bestPrice": 6.49,
     "bestShop": "Steam",
-    "bestUrl": "https://store.steampowered.com/app/3352080/",
-    "steamUrl": "https://store.steampowered.com/app/3352080/",
+    "bestUrl": "https://store.steampowered.com/app/2893810/",
+    "steamUrl": "https://store.steampowered.com/app/2893810/",
     "edUrl": "https://www.digitalcombatsimulator.com/en/shop/modules/f-5e/",
     "discountPercent": 50,
-    "allTimeLow": 25.99,
-    "avgPrice": 32.92,
+    "allTimeLow": 6.49,
+    "avgPrice": 31.62,
     "lastUpdated": "27.12.2026",
     "history": [
       {
@@ -1146,7 +1146,7 @@
       },
       {
         "date": "27.12.2026",
-        "steam": 25.99,
+        "steam": 6.49,
         "ed": 55.19
       }
     ]
