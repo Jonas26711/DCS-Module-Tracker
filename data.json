@@ -255,19 +255,19 @@
     "id": "f14",
     "name": "DCS: F-14 Tomcat",
     "category": "Flugzeuge",
-    "image": "https://shared.akamai.https://steamstatic.com4907940/header.jpg",
+    "image": "https://shared.akamai.https://steamstatic.com411893/header.jpg",
     "fallbackImage": "https://www.digitalcombatsimulator.com/upload/iblock/56e/2a6ff786o1tg7aoq20efuxqu297kecmm/dcs_f14.jpg",
-    "steamPrice": 48.99,
+    "steamPrice": 41.99,
     "edPrice": 73.59,
-    "originalPrice": 48.99,
-    "bestPrice": 48.99,
+    "originalPrice": 69.99,
+    "bestPrice": 41.99,
     "bestShop": "Steam",
-    "bestUrl": "https://store.steampowered.com/app/4907940/",
-    "steamUrl": "https://store.steampowered.com/app/4907940/",
+    "bestUrl": "https://store.steampowered.com/app/411893/",
+    "steamUrl": "https://store.steampowered.com/app/411893/",
     "edUrl": "https://www.digitalcombatsimulator.com/en/shop/modules/tomcat/",
-    "discountPercent": 0,
+    "discountPercent": 40,
     "allTimeLow": 41.99,
-    "avgPrice": 45.99,
+    "avgPrice": 45.66,
     "lastUpdated": "02.01.2027",
     "history": [
       {
@@ -372,7 +372,7 @@
       },
       {
         "date": "02.01.2027",
-        "steam": 48.99,
+        "steam": 41.99,
         "ed": 73.59
       }
     ]
@@ -1389,19 +1389,19 @@
     "id": "f5e",
     "name": "DCS: F-5E Tiger II",
     "category": "Flugzeuge",
-    "image": "https://shared.akamai.https://steamstatic.com3352080/header.jpg",
+    "image": "https://shared.akamai.https://steamstatic.com2893810/header.jpg",
     "fallbackImage": "",
-    "steamPrice": 25.99,
+    "steamPrice": 6.49,
     "edPrice": 55.19,
-    "originalPrice": 51.99,
-    "bestPrice": 25.99,
+    "originalPrice": 12.99,
+    "bestPrice": 6.49,
     "bestShop": "Steam",
-    "bestUrl": "https://store.steampowered.com/app/3352080/",
-    "steamUrl": "https://store.steampowered.com/app/3352080/",
+    "bestUrl": "https://store.steampowered.com/app/2893810/",
+    "steamUrl": "https://store.steampowered.com/app/2893810/",
     "edUrl": "https://www.digitalcombatsimulator.com/en/shop/modules/f-5e/",
     "discountPercent": 50,
     "allTimeLow": 6.49,
-    "avgPrice": 30.94,
+    "avgPrice": 30.01,
     "lastUpdated": "02.01.2027",
     "history": [
       {
@@ -1506,7 +1506,7 @@
       },
       {
         "date": "02.01.2027",
-        "steam": 25.99,
+        "steam": 6.49,
         "ed": 55.19
       }
     ]
