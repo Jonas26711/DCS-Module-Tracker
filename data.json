@@ -15,8 +15,8 @@
     "edUrl": "https://www.digitalcombatsimulator.com/en/shop/modules/hornet/",
     "discountPercent": 50,
     "allTimeLow": 34.99,
-    "avgPrice": 41.99,
-    "lastUpdated": "01.01.2027",
+    "avgPrice": 41.66,
+    "lastUpdated": "02.01.2027",
     "history": [
       {
         "date": "Start-Ref.",
@@ -115,6 +115,11 @@
       },
       {
         "date": "01.01.2027",
+        "steam": 34.99,
+        "ed": 73.59
+      },
+      {
+        "date": "02.01.2027",
         "steam": 34.99,
         "ed": 73.59
       }
@@ -136,8 +141,8 @@
     "edUrl": "https://www.digitalcombatsimulator.com/en/shop/modules/viper/",
     "discountPercent": 50,
     "allTimeLow": 34.99,
-    "avgPrice": 41.99,
-    "lastUpdated": "01.01.2027",
+    "avgPrice": 41.66,
+    "lastUpdated": "02.01.2027",
     "history": [
       {
         "date": "Start-Ref.",
@@ -236,6 +241,11 @@
       },
       {
         "date": "01.01.2027",
+        "steam": 34.99,
+        "ed": 73.59
+      },
+      {
+        "date": "02.01.2027",
         "steam": 34.99,
         "ed": 73.59
       }
@@ -245,20 +255,20 @@
     "id": "f14",
     "name": "DCS: F-14 Tomcat",
     "category": "Flugzeuge",
-    "image": "https://shared.akamai.https://steamstatic.com411893/header.jpg",
+    "image": "https://shared.akamai.https://steamstatic.com4907940/header.jpg",
     "fallbackImage": "https://www.digitalcombatsimulator.com/upload/iblock/56e/2a6ff786o1tg7aoq20efuxqu297kecmm/dcs_f14.jpg",
-    "steamPrice": 41.99,
+    "steamPrice": 48.99,
     "edPrice": 73.59,
-    "originalPrice": 69.99,
-    "bestPrice": 41.99,
+    "originalPrice": 48.99,
+    "bestPrice": 48.99,
     "bestShop": "Steam",
-    "bestUrl": "https://store.steampowered.com/app/411893/",
-    "steamUrl": "https://store.steampowered.com/app/411893/",
+    "bestUrl": "https://store.steampowered.com/app/4907940/",
+    "steamUrl": "https://store.steampowered.com/app/4907940/",
     "edUrl": "https://www.digitalcombatsimulator.com/en/shop/modules/tomcat/",
-    "discountPercent": 40,
+    "discountPercent": 0,
     "allTimeLow": 41.99,
-    "avgPrice": 45.84,
-    "lastUpdated": "01.01.2027",
+    "avgPrice": 45.99,
+    "lastUpdated": "02.01.2027",
     "history": [
       {
         "date": "Start-Ref.",
@@ -358,6 +368,11 @@
       {
         "date": "01.01.2027",
         "steam": 41.99,
+        "ed": 73.59
+      },
+      {
+        "date": "02.01.2027",
+        "steam": 48.99,
         "ed": 73.59
       }
     ]
@@ -378,8 +393,8 @@
     "edUrl": "https://www.digitalcombatsimulator.com/en/shop/modules/phantom/",
     "discountPercent": 40,
     "allTimeLow": 41.99,
-    "avgPrice": 47.59,
-    "lastUpdated": "01.01.2027",
+    "avgPrice": 47.32,
+    "lastUpdated": "02.01.2027",
     "history": [
       {
         "date": "Start-Ref.",
@@ -478,6 +493,11 @@
       },
       {
         "date": "01.01.2027",
+        "steam": 41.99,
+        "ed": 73.59
+      },
+      {
+        "date": "02.01.2027",
         "steam": 41.99,
         "ed": 73.59
       }
@@ -499,8 +519,8 @@
     "edUrl": "https://www.digitalcombatsimulator.com/en/shop/modules/tank_killer/",
     "discountPercent": 50,
     "allTimeLow": 34.99,
-    "avgPrice": 41.99,
-    "lastUpdated": "01.01.2027",
+    "avgPrice": 41.66,
+    "lastUpdated": "02.01.2027",
     "history": [
       {
         "date": "Start-Ref.",
@@ -599,6 +619,11 @@
       },
       {
         "date": "01.01.2027",
+        "steam": 34.99,
+        "ed": 73.59
+      },
+      {
+        "date": "02.01.2027",
         "steam": 34.99,
         "ed": 73.59
       }
@@ -621,7 +646,7 @@
     "discountPercent": 0,
     "allTimeLow": 73.59,
     "avgPrice": 73.59,
-    "lastUpdated": "01.01.2027",
+    "lastUpdated": "02.01.2027",
     "history": [
       {
         "date": "Start-Ref.",
@@ -720,6 +745,11 @@
       },
       {
         "date": "01.01.2027",
+        "steam": 73.59,
+        "ed": 73.59
+      },
+      {
+        "date": "02.01.2027",
         "steam": 73.59,
         "ed": 73.59
       }
@@ -741,8 +771,8 @@
     "edUrl": "https://www.digitalcombatsimulator.com/en/shop/modules/jf-17/",
     "discountPercent": 30,
     "allTimeLow": 48.99,
-    "avgPrice": 53.19,
-    "lastUpdated": "01.01.2027",
+    "avgPrice": 52.99,
+    "lastUpdated": "02.01.2027",
     "history": [
       {
         "date": "Start-Ref.",
@@ -841,6 +871,11 @@
       },
       {
         "date": "01.01.2027",
+        "steam": 48.99,
+        "ed": 73.59
+      },
+      {
+        "date": "02.01.2027",
         "steam": 48.99,
         "ed": 73.59
       }
@@ -863,7 +898,7 @@
     "discountPercent": 0,
     "allTimeLow": 55.19,
     "avgPrice": 55.19,
-    "lastUpdated": "01.01.2027",
+    "lastUpdated": "02.01.2027",
     "history": [
       {
         "date": "Start-Ref.",
@@ -962,6 +997,11 @@
       },
       {
         "date": "01.01.2027",
+        "steam": 55.19,
+        "ed": 55.19
+      },
+      {
+        "date": "02.01.2027",
         "steam": 55.19,
         "ed": 55.19
       }
@@ -984,7 +1024,7 @@
     "discountPercent": 0,
     "allTimeLow": 64.39,
     "avgPrice": 64.39,
-    "lastUpdated": "01.01.2027",
+    "lastUpdated": "02.01.2027",
     "history": [
       {
         "date": "Start-Ref.",
@@ -1083,6 +1123,11 @@
       },
       {
         "date": "01.01.2027",
+        "steam": 64.39,
+        "ed": 64.39
+      },
+      {
+        "date": "02.01.2027",
         "steam": 64.39,
         "ed": 64.39
       }
@@ -1104,8 +1149,8 @@
     "edUrl": "https://www.digitalcombatsimulator.com/en/shop/modules/viggen/",
     "discountPercent": 40,
     "allTimeLow": 31.19,
-    "avgPrice": 35.35,
-    "lastUpdated": "01.01.2027",
+    "avgPrice": 35.15,
+    "lastUpdated": "02.01.2027",
     "history": [
       {
         "date": "Start-Ref.",
@@ -1204,6 +1249,11 @@
       },
       {
         "date": "01.01.2027",
+        "steam": 31.19,
+        "ed": 55.19
+      },
+      {
+        "date": "02.01.2027",
         "steam": 31.19,
         "ed": 55.19
       }
@@ -1225,8 +1275,8 @@
     "edUrl": "https://www.digitalcombatsimulator.com/en/shop/modules/mig21bis/",
     "discountPercent": 50,
     "allTimeLow": 21.49,
-    "avgPrice": 25.79,
-    "lastUpdated": "01.01.2027",
+    "avgPrice": 25.59,
+    "lastUpdated": "02.01.2027",
     "history": [
       {
         "date": "Start-Ref.",
@@ -1325,6 +1375,11 @@
       },
       {
         "date": "01.01.2027",
+        "steam": 21.49,
+        "ed": 45.99
+      },
+      {
+        "date": "02.01.2027",
         "steam": 21.49,
         "ed": 45.99
       }
@@ -1346,8 +1401,8 @@
     "edUrl": "https://www.digitalcombatsimulator.com/en/shop/modules/f-5e/",
     "discountPercent": 50,
     "allTimeLow": 6.49,
-    "avgPrice": 31.19,
-    "lastUpdated": "01.01.2027",
+    "avgPrice": 30.94,
+    "lastUpdated": "02.01.2027",
     "history": [
       {
         "date": "Start-Ref.",
@@ -1446,6 +1501,11 @@
       },
       {
         "date": "01.01.2027",
+        "steam": 25.99,
+        "ed": 55.19
+      },
+      {
+        "date": "02.01.2027",
         "steam": 25.99,
         "ed": 55.19
       }
@@ -1455,20 +1515,20 @@
     "id": "f86f",
     "name": "DCS: F-86F Sabre",
     "category": "Flugzeuge",
-    "image": "https://shared.akamai.https://steamstatic.com306240/header.jpg",
+    "image": "https://shared.akamai.https://steamstatic.com2893800/header.jpg",
     "fallbackImage": "https://www.digitalcombatsimulator.com/upload/iblock/869/munc6oa2qmis8sygjz477l5xb417huel/dcs_f86f.jpg",
-    "steamPrice": 21.49,
+    "steamPrice": 6.49,
     "edPrice": 45.99,
-    "originalPrice": 42.99,
-    "bestPrice": 21.49,
+    "originalPrice": 12.99,
+    "bestPrice": 6.49,
     "bestShop": "Steam",
-    "bestUrl": "https://store.steampowered.com/app/306240/",
-    "steamUrl": "https://store.steampowered.com/app/306240/",
+    "bestUrl": "https://store.steampowered.com/app/2893800/",
+    "steamUrl": "https://store.steampowered.com/app/2893800/",
     "edUrl": "https://www.digitalcombatsimulator.com/en/shop/modules/sabre/",
     "discountPercent": 50,
     "allTimeLow": 6.49,
-    "avgPrice": 14.54,
-    "lastUpdated": "01.01.2027",
+    "avgPrice": 14.16,
+    "lastUpdated": "02.01.2027",
     "history": [
       {
         "date": "Start-Ref.",
@@ -1568,6 +1628,11 @@
       {
         "date": "01.01.2027",
         "steam": 21.49,
+        "ed": 45.99
+      },
+      {
+        "date": "02.01.2027",
+        "steam": 6.49,
         "ed": 45.99
       }
     ]
@@ -1588,8 +1653,8 @@
     "edUrl": "https://www.digitalcombatsimulator.com/en/shop/modules/mig15bis/",
     "discountPercent": 50,
     "allTimeLow": 21.49,
-    "avgPrice": 25.79,
-    "lastUpdated": "01.01.2027",
+    "avgPrice": 25.59,
+    "lastUpdated": "02.01.2027",
     "history": [
       {
         "date": "Start-Ref.",
@@ -1688,6 +1753,11 @@
       },
       {
         "date": "01.01.2027",
+        "steam": 21.49,
+        "ed": 45.99
+      },
+      {
+        "date": "02.01.2027",
         "steam": 21.49,
         "ed": 45.99
       }
@@ -1710,7 +1780,7 @@
     "discountPercent": 0,
     "allTimeLow": 45.99,
     "avgPrice": 45.99,
-    "lastUpdated": "01.01.2027",
+    "lastUpdated": "02.01.2027",
     "history": [
       {
         "date": "Start-Ref.",
@@ -1809,6 +1879,11 @@
       },
       {
         "date": "01.01.2027",
+        "steam": 45.99,
+        "ed": 45.99
+      },
+      {
+        "date": "02.01.2027",
         "steam": 45.99,
         "ed": 45.99
       }
@@ -1831,7 +1906,7 @@
     "discountPercent": 0,
     "allTimeLow": 54.99,
     "avgPrice": 54.99,
-    "lastUpdated": "01.01.2027",
+    "lastUpdated": "02.01.2027",
     "history": [
       {
         "date": "Start-Ref.",
@@ -1930,6 +2005,11 @@
       },
       {
         "date": "01.01.2027",
+        "steam": 54.99,
+        "ed": 73.59
+      },
+      {
+        "date": "02.01.2027",
         "steam": 54.99,
         "ed": 73.59
       }
@@ -1951,8 +2031,8 @@
     "edUrl": "https://www.digitalcombatsimulator.com/en/shop/modules/mb-339/",
     "discountPercent": 50,
     "allTimeLow": 25.99,
-    "avgPrice": 31.19,
-    "lastUpdated": "01.01.2027",
+    "avgPrice": 30.94,
+    "lastUpdated": "02.01.2027",
     "history": [
       {
         "date": "Start-Ref.",
@@ -2051,6 +2131,11 @@
       },
       {
         "date": "01.01.2027",
+        "steam": 25.99,
+        "ed": 55.19
+      },
+      {
+        "date": "02.01.2027",
         "steam": 25.99,
         "ed": 55.19
       }
@@ -2072,8 +2157,8 @@
     "edUrl": "https://www.digitalcombatsimulator.com/en/shop/modules/albatros/",
     "discountPercent": 50,
     "allTimeLow": 25.99,
-    "avgPrice": 29.99,
-    "lastUpdated": "01.01.2027",
+    "avgPrice": 29.8,
+    "lastUpdated": "02.01.2027",
     "history": [
       {
         "date": "Start-Ref.",
@@ -2172,6 +2257,11 @@
       },
       {
         "date": "01.01.2027",
+        "steam": 25.99,
+        "ed": 45.99
+      },
+      {
+        "date": "02.01.2027",
         "steam": 25.99,
         "ed": 45.99
       }
@@ -2193,8 +2283,8 @@
     "edUrl": "https://www.digitalcombatsimulator.com/en/shop/modules/dcs_p51d_mustang/",
     "discountPercent": 50,
     "allTimeLow": 21.49,
-    "avgPrice": 22.71,
-    "lastUpdated": "01.01.2027",
+    "avgPrice": 22.65,
+    "lastUpdated": "02.01.2027",
     "history": [
       {
         "date": "Start-Ref.",
@@ -2293,6 +2383,11 @@
       },
       {
         "date": "01.01.2027",
+        "steam": 21.49,
+        "ed": 27.59
+      },
+      {
+        "date": "02.01.2027",
         "steam": 21.49,
         "ed": 27.59
       }
@@ -2314,8 +2409,8 @@
     "edUrl": "https://www.digitalcombatsimulator.com/en/shop/modules/spitfire/",
     "discountPercent": 50,
     "allTimeLow": 21.49,
-    "avgPrice": 25.79,
-    "lastUpdated": "01.01.2027",
+    "avgPrice": 25.59,
+    "lastUpdated": "02.01.2027",
     "history": [
       {
         "date": "Start-Ref.",
@@ -2414,6 +2509,11 @@
       },
       {
         "date": "01.01.2027",
+        "steam": 21.49,
+        "ed": 45.99
+      },
+      {
+        "date": "02.01.2027",
         "steam": 21.49,
         "ed": 45.99
       }
@@ -2435,8 +2535,8 @@
     "edUrl": "https://www.digitalcombatsimulator.com/en/shop/modules/kurfurst/",
     "discountPercent": 50,
     "allTimeLow": 21.49,
-    "avgPrice": 25.79,
-    "lastUpdated": "01.01.2027",
+    "avgPrice": 25.59,
+    "lastUpdated": "02.01.2027",
     "history": [
       {
         "date": "Start-Ref.",
@@ -2535,6 +2635,11 @@
       },
       {
         "date": "01.01.2027",
+        "steam": 21.49,
+        "ed": 45.99
+      },
+      {
+        "date": "02.01.2027",
         "steam": 21.49,
         "ed": 45.99
       }
@@ -2556,8 +2661,8 @@
     "edUrl": "https://www.digitalcombatsimulator.com/en/shop/modules/dora/",
     "discountPercent": 50,
     "allTimeLow": 21.49,
-    "avgPrice": 25.79,
-    "lastUpdated": "01.01.2027",
+    "avgPrice": 25.59,
+    "lastUpdated": "02.01.2027",
     "history": [
       {
         "date": "Start-Ref.",
@@ -2656,6 +2761,11 @@
       },
       {
         "date": "01.01.2027",
+        "steam": 21.49,
+        "ed": 45.99
+      },
+      {
+        "date": "02.01.2027",
         "steam": 21.49,
         "ed": 45.99
       }
@@ -2677,8 +2787,8 @@
     "edUrl": "https://www.digitalcombatsimulator.com/en/shop/modules/mosquito/",
     "discountPercent": 40,
     "allTimeLow": 25.79,
-    "avgPrice": 29.23,
-    "lastUpdated": "01.01.2027",
+    "avgPrice": 29.07,
+    "lastUpdated": "02.01.2027",
     "history": [
       {
         "date": "Start-Ref.",
@@ -2777,6 +2887,11 @@
       },
       {
         "date": "01.01.2027",
+        "steam": 25.79,
+        "ed": 55.19
+      },
+      {
+        "date": "02.01.2027",
         "steam": 25.79,
         "ed": 55.19
       }
@@ -2798,8 +2913,8 @@
     "edUrl": "https://www.digitalcombatsimulator.com/en/shop/modules/thunderbolt/",
     "discountPercent": 50,
     "allTimeLow": 21.49,
-    "avgPrice": 25.79,
-    "lastUpdated": "01.01.2027",
+    "avgPrice": 25.59,
+    "lastUpdated": "02.01.2027",
     "history": [
       {
         "date": "Start-Ref.",
@@ -2898,6 +3013,11 @@
       },
       {
         "date": "01.01.2027",
+        "steam": 21.49,
+        "ed": 45.99
+      },
+      {
+        "date": "02.01.2027",
         "steam": 21.49,
         "ed": 45.99
       }
@@ -2919,8 +3039,8 @@
     "edUrl": "https://www.digitalcombatsimulator.com/en/shop/modules/ah-64d/",
     "discountPercent": 38,
     "allTimeLow": 34.09,
-    "avgPrice": 38.27,
-    "lastUpdated": "01.01.2027",
+    "avgPrice": 38.07,
+    "lastUpdated": "02.01.2027",
     "history": [
       {
         "date": "Start-Ref.",
@@ -3019,6 +3139,11 @@
       },
       {
         "date": "01.01.2027",
+        "steam": 34.09,
+        "ed": 55.19
+      },
+      {
+        "date": "02.01.2027",
         "steam": 34.09,
         "ed": 55.19
       }
@@ -3040,8 +3165,8 @@
     "edUrl": "https://www.digitalcombatsimulator.com/en/shop/modules/hind/",
     "discountPercent": 42,
     "allTimeLow": 30.15,
-    "avgPrice": 34.52,
-    "lastUpdated": "01.01.2027",
+    "avgPrice": 34.31,
+    "lastUpdated": "02.01.2027",
     "history": [
       {
         "date": "Start-Ref.",
@@ -3140,6 +3265,11 @@
       },
       {
         "date": "01.01.2027",
+        "steam": 30.15,
+        "ed": 64.39
+      },
+      {
+        "date": "02.01.2027",
         "steam": 30.15,
         "ed": 64.39
       }
@@ -3161,8 +3291,8 @@
     "edUrl": "https://www.digitalcombatsimulator.com/en/shop/modules/black_shark_3/",
     "discountPercent": 50,
     "allTimeLow": 29.99,
-    "avgPrice": 35.99,
-    "lastUpdated": "01.01.2027",
+    "avgPrice": 35.7,
+    "lastUpdated": "02.01.2027",
     "history": [
       {
         "date": "Start-Ref.",
@@ -3261,6 +3391,11 @@
       },
       {
         "date": "01.01.2027",
+        "steam": 29.99,
+        "ed": 64.39
+      },
+      {
+        "date": "02.01.2027",
         "steam": 29.99,
         "ed": 64.39
       }
@@ -3282,8 +3417,8 @@
     "edUrl": "https://www.digitalcombatsimulator.com/en/shop/modules/dcs_uh1h_huey/",
     "discountPercent": 50,
     "allTimeLow": 21.49,
-    "avgPrice": 25.79,
-    "lastUpdated": "01.01.2027",
+    "avgPrice": 25.59,
+    "lastUpdated": "02.01.2027",
     "history": [
       {
         "date": "Start-Ref.",
@@ -3382,6 +3517,11 @@
       },
       {
         "date": "01.01.2027",
+        "steam": 21.49,
+        "ed": 45.99
+      },
+      {
+        "date": "02.01.2027",
         "steam": 21.49,
         "ed": 45.99
       }
@@ -3403,8 +3543,8 @@
     "edUrl": "https://www.digitalcombatsimulator.com/en/shop/modules/dcs_mi8mtv2_magnificent_eight/",
     "discountPercent": 50,
     "allTimeLow": 2.49,
-    "avgPrice": 2.99,
-    "lastUpdated": "01.01.2027",
+    "avgPrice": 2.97,
+    "lastUpdated": "02.01.2027",
     "history": [
       {
         "date": "Start-Ref.",
@@ -3503,6 +3643,11 @@
       },
       {
         "date": "01.01.2027",
+        "steam": 2.49,
+        "ed": 45.99
+      },
+      {
+        "date": "02.01.2027",
         "steam": 2.49,
         "ed": 45.99
       }
@@ -3525,7 +3670,7 @@
     "discountPercent": 0,
     "allTimeLow": 42.99,
     "avgPrice": 42.99,
-    "lastUpdated": "01.01.2027",
+    "lastUpdated": "02.01.2027",
     "history": [
       {
         "date": "Start-Ref.",
@@ -3624,6 +3769,11 @@
       },
       {
         "date": "01.01.2027",
+        "steam": 42.99,
+        "ed": 45.99
+      },
+      {
+        "date": "02.01.2027",
         "steam": 42.99,
         "ed": 45.99
       }
@@ -3646,7 +3796,7 @@
     "discountPercent": 0,
     "allTimeLow": 59.99,
     "avgPrice": 59.99,
-    "lastUpdated": "01.01.2027",
+    "lastUpdated": "02.01.2027",
     "history": [
       {
         "date": "Start-Ref.",
@@ -3745,6 +3895,11 @@
       },
       {
         "date": "01.01.2027",
+        "steam": 59.99,
+        "ed": 64.39
+      },
+      {
+        "date": "02.01.2027",
         "steam": 59.99,
         "ed": 64.39
       }
@@ -3766,8 +3921,8 @@
     "edUrl": "https://www.digitalcombatsimulator.com/en/shop/modules/chinook/",
     "discountPercent": 37,
     "allTimeLow": 29.6,
-    "avgPrice": 33.08,
-    "lastUpdated": "01.01.2027",
+    "avgPrice": 32.91,
+    "lastUpdated": "02.01.2027",
     "history": [
       {
         "date": "Start-Ref.",
@@ -3866,6 +4021,11 @@
       },
       {
         "date": "01.01.2027",
+        "steam": 29.6,
+        "ed": 64.39
+      },
+      {
+        "date": "02.01.2027",
         "steam": 29.6,
         "ed": 64.39
       }
@@ -3887,8 +4047,8 @@
     "edUrl": "https://www.digitalcombatsimulator.com/en/shop/terrains/syria_terrain/",
     "discountPercent": 20,
     "allTimeLow": 41.59,
-    "avgPrice": 43.67,
-    "lastUpdated": "01.01.2027",
+    "avgPrice": 43.57,
+    "lastUpdated": "02.01.2027",
     "history": [
       {
         "date": "Start-Ref.",
@@ -3987,6 +4147,11 @@
       },
       {
         "date": "01.01.2027",
+        "steam": 41.59,
+        "ed": 55.19
+      },
+      {
+        "date": "02.01.2027",
         "steam": 41.59,
         "ed": 55.19
       }
@@ -4008,8 +4173,8 @@
     "edUrl": "https://www.digitalcombatsimulator.com/en/shop/terrains/persiangulf_terrain/",
     "discountPercent": 50,
     "allTimeLow": 21.49,
-    "avgPrice": 25.79,
-    "lastUpdated": "01.01.2027",
+    "avgPrice": 25.59,
+    "lastUpdated": "02.01.2027",
     "history": [
       {
         "date": "Start-Ref.",
@@ -4108,6 +4273,11 @@
       },
       {
         "date": "01.01.2027",
+        "steam": 21.49,
+        "ed": 45.99
+      },
+      {
+        "date": "02.01.2027",
         "steam": 21.49,
         "ed": 45.99
       }
@@ -4129,8 +4299,8 @@
     "edUrl": "https://www.digitalcombatsimulator.com/en/shop/terrains/nttr_terrain/",
     "discountPercent": 50,
     "allTimeLow": 21.49,
-    "avgPrice": 25.79,
-    "lastUpdated": "01.01.2027",
+    "avgPrice": 25.59,
+    "lastUpdated": "02.01.2027",
     "history": [
       {
         "date": "Start-Ref.",
@@ -4229,6 +4399,11 @@
       },
       {
         "date": "01.01.2027",
+        "steam": 21.49,
+        "ed": 45.99
+      },
+      {
+        "date": "02.01.2027",
         "steam": 21.49,
         "ed": 45.99
       }
@@ -4250,8 +4425,8 @@
     "edUrl": "https://www.digitalcombatsimulator.com/en/shop/terrains/the_channel_terrain/",
     "discountPercent": 38,
     "allTimeLow": 21.07,
-    "avgPrice": 23.65,
-    "lastUpdated": "01.01.2027",
+    "avgPrice": 23.53,
+    "lastUpdated": "02.01.2027",
     "history": [
       {
         "date": "Start-Ref.",
@@ -4350,6 +4525,11 @@
       },
       {
         "date": "01.01.2027",
+        "steam": 21.07,
+        "ed": 45.99
+      },
+      {
+        "date": "02.01.2027",
         "steam": 21.07,
         "ed": 45.99
       }
@@ -4371,8 +4551,8 @@
     "edUrl": "https://www.digitalcombatsimulator.com/en/shop/terrains/normandy_2_terrain/",
     "discountPercent": 30,
     "allTimeLow": 36.39,
-    "avgPrice": 39.51,
-    "lastUpdated": "01.01.2027",
+    "avgPrice": 39.36,
+    "lastUpdated": "02.01.2027",
     "history": [
       {
         "date": "Start-Ref.",
@@ -4471,6 +4651,11 @@
       },
       {
         "date": "01.01.2027",
+        "steam": 36.39,
+        "ed": 55.19
+      },
+      {
+        "date": "02.01.2027",
         "steam": 36.39,
         "ed": 55.19
       }
@@ -4492,8 +4677,8 @@
     "edUrl": "https://www.digitalcombatsimulator.com/en/shop/terrains/south_atlantic_terrain/",
     "discountPercent": 40,
     "allTimeLow": 28.19,
-    "avgPrice": 31.95,
-    "lastUpdated": "01.01.2027",
+    "avgPrice": 31.77,
+    "lastUpdated": "02.01.2027",
     "history": [
       {
         "date": "Start-Ref.",
@@ -4592,6 +4777,11 @@
       },
       {
         "date": "01.01.2027",
+        "steam": 28.19,
+        "ed": 64.39
+      },
+      {
+        "date": "02.01.2027",
         "steam": 28.19,
         "ed": 64.39
       }
@@ -4614,7 +4804,7 @@
     "discountPercent": 0,
     "allTimeLow": 42.99,
     "avgPrice": 42.99,
-    "lastUpdated": "01.01.2027",
+    "lastUpdated": "02.01.2027",
     "history": [
       {
         "date": "Start-Ref.",
@@ -4713,6 +4903,11 @@
       },
       {
         "date": "01.01.2027",
+        "steam": 42.99,
+        "ed": 45.99
+      },
+      {
+        "date": "02.01.2027",
         "steam": 42.99,
         "ed": 45.99
       }
@@ -4734,8 +4929,8 @@
     "edUrl": "https://www.digitalcombatsimulator.com/en/shop/terrains/kola_terrain/",
     "discountPercent": 35,
     "allTimeLow": 38.99,
-    "avgPrice": 43.19,
-    "lastUpdated": "01.01.2027",
+    "avgPrice": 42.99,
+    "lastUpdated": "02.01.2027",
     "history": [
       {
         "date": "Start-Ref.",
@@ -4834,6 +5029,11 @@
       },
       {
         "date": "01.01.2027",
+        "steam": 38.99,
+        "ed": 64.39
+      },
+      {
+        "date": "02.01.2027",
         "steam": 38.99,
         "ed": 64.39
       }
@@ -4855,8 +5055,8 @@
     "edUrl": "https://www.digitalcombatsimulator.com/en/shop/terrains/afghanistan_terrain/",
     "discountPercent": 50,
     "allTimeLow": 12.99,
-    "avgPrice": 15.59,
-    "lastUpdated": "01.01.2027",
+    "avgPrice": 15.47,
+    "lastUpdated": "02.01.2027",
     "history": [
       {
         "date": "Start-Ref.",
@@ -4955,6 +5155,11 @@
       },
       {
         "date": "01.01.2027",
+        "steam": 12.99,
+        "ed": 64.39
+      },
+      {
+        "date": "02.01.2027",
         "steam": 12.99,
         "ed": 64.39
       }
@@ -4976,8 +5181,8 @@
     "edUrl": "https://www.digitalcombatsimulator.com/en/shop/terrains/iraq_terrain/",
     "discountPercent": 50,
     "allTimeLow": 16.99,
-    "avgPrice": 20.39,
-    "lastUpdated": "01.01.2027",
+    "avgPrice": 20.23,
+    "lastUpdated": "02.01.2027",
     "history": [
       {
         "date": "Start-Ref.",
@@ -5076,6 +5281,11 @@
       },
       {
         "date": "01.01.2027",
+        "steam": 16.99,
+        "ed": 64.39
+      },
+      {
+        "date": "02.01.2027",
         "steam": 16.99,
         "ed": 64.39
       }
